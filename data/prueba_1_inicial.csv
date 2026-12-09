@@ -1,0 +1,844 @@
+component_id,category,subcategory,symptoms,step_1,result_1,step_2,result_2
+1,ABS System,ABS Control Module,ABS warning light on,Check ABS fuse,Blown,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,ABS warning light on,Check ABS fuse,Blown,Inspect wiring to ABS module,Good wiring
+1,ABS System,ABS Control Module,ABS warning light on,Check ABS fuse,Intact,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,ABS warning light on,Check ABS fuse,Intact,Inspect wiring to ABS module,Good wiring
+1,ABS System,ABS Control Module,Brake pedal pulsation,Check ABS fuse,Blown,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,Brake pedal pulsation,Check ABS fuse,Blown,Inspect wiring to ABS module,Good wiring
+1,ABS System,ABS Control Module,Brake pedal pulsation,Check ABS fuse,Intact,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,Brake pedal pulsation,Check ABS fuse,Intact,Inspect wiring to ABS module,Good wiring
+1,ABS System,ABS Control Module,ABS warning light on + Brake pedal pulsation,Check ABS fuse,Blown,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,ABS warning light on + Brake pedal pulsation,Check ABS fuse,Blown,Inspect wiring to ABS module,Good wiring
+1,ABS System,ABS Control Module,ABS warning light on + Brake pedal pulsation,Check ABS fuse,Intact,Inspect wiring to ABS module,Faulty wiring
+1,ABS System,ABS Control Module,ABS warning light on + Brake pedal pulsation,Check ABS fuse,Intact,Inspect wiring to ABS module,Good wiring
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Clean/intact
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Clean/intact
+2,ABS System,ABS Wheel Speed Sensor,Erratic speedometer,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,Erratic speedometer,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Clean/intact
+2,ABS System,ABS Wheel Speed Sensor,Erratic speedometer,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,Erratic speedometer,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Clean/intact
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on + Erratic speedometer,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on + Erratic speedometer,Inspect wheel speed sensor connections,Loose connections,Check wheel speed sensor for debris or damage,Clean/intact
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on + Erratic speedometer,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Dirty/damaged
+2,ABS System,ABS Wheel Speed Sensor,ABS light stays on + Erratic speedometer,Inspect wheel speed sensor connections,Secure connections,Check wheel speed sensor for debris or damage,Clean/intact
+3,ABS System,Brake Booster,Spongy brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Normal vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Normal vacuum pressure
+3,ABS System,Brake Booster,Hard brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Hard brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Normal vacuum pressure
+3,ABS System,Brake Booster,Hard brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Hard brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Normal vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal + Hard brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal + Hard brake pedal,Check brake booster vacuum hose,Leaking,Test brake booster vacuum pressure,Normal vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal + Hard brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Low vacuum pressure
+3,ABS System,Brake Booster,Spongy brake pedal + Hard brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Normal vacuum pressure
+4,ABS System,Brake Caliper,Brake pulling to one side,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake pulling to one side,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Free-moving piston
+4,ABS System,Brake Caliper,Brake pulling to one side,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake pulling to one side,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Free-moving piston
+4,ABS System,Brake Caliper,Brake dragging,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake dragging,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Free-moving piston
+4,ABS System,Brake Caliper,Brake dragging,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake dragging,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Free-moving piston
+4,ABS System,Brake Caliper,Brake pulling to one side + Brake dragging,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake pulling to one side + Brake dragging,Inspect brake caliper for leaks,Leaking fluid,Check brake caliper piston operation,Free-moving piston
+4,ABS System,Brake Caliper,Brake pulling to one side + Brake dragging,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Stuck piston
+4,ABS System,Brake Caliper,Brake pulling to one side + Brake dragging,Inspect brake caliper for leaks,No leaks,Check brake caliper piston operation,Free-moving piston
+5,ABS System,Brake Hose,Brake fluid leak,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Brake fluid leak,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Passes pressure test
+5,ABS System,Brake Hose,Brake fluid leak,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Brake fluid leak,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Passes pressure test
+5,ABS System,Brake Hose,Soft brake pedal,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Soft brake pedal,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Passes pressure test
+5,ABS System,Brake Hose,Soft brake pedal,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Soft brake pedal,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Passes pressure test
+5,ABS System,Brake Hose,Brake fluid leak + Soft brake pedal,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Brake fluid leak + Soft brake pedal,Inspect brake hose for cracks or leaks,Cracked/leaking hose,Pressure test brake hose,Passes pressure test
+5,ABS System,Brake Hose,Brake fluid leak + Soft brake pedal,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Failed pressure test
+5,ABS System,Brake Hose,Brake fluid leak + Soft brake pedal,Inspect brake hose for cracks or leaks,Intact hose,Pressure test brake hose,Passes pressure test
+6,ABS System,Brake Master Cylinder,Spongy brake pedal,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Spongy brake pedal,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Intact
+6,ABS System,Brake Master Cylinder,Spongy brake pedal,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Spongy brake pedal,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Intact
+6,ABS System,Brake Master Cylinder,Brake fluid leaks,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Brake fluid leaks,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Intact
+6,ABS System,Brake Master Cylinder,Brake fluid leaks,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Brake fluid leaks,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Intact
+6,ABS System,Brake Master Cylinder,Spongy brake pedal + Brake fluid leaks,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Spongy brake pedal + Brake fluid leaks,Check brake fluid level in master cylinder,Low fluid level,Inspect master cylinder for leaks or damage,Intact
+6,ABS System,Brake Master Cylinder,Spongy brake pedal + Brake fluid leaks,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+6,ABS System,Brake Master Cylinder,Spongy brake pedal + Brake fluid leaks,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Intact
+10,Air Conditioning System,AC Compressor,No cold air from vents,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Intact compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Intact compressor
+10,Air Conditioning System,AC Compressor,Loud noise when AC is on,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,Loud noise when AC is on,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Intact compressor
+10,Air Conditioning System,AC Compressor,Loud noise when AC is on,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,Loud noise when AC is on,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Intact compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents + Loud noise when AC is on,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents + Loud noise when AC is on,Check AC compressor clutch operation,Clutch not engaging,Inspect AC compressor for leaks or damage,Intact compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents + Loud noise when AC is on,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Leaking/damaged compressor
+10,Air Conditioning System,AC Compressor,No cold air from vents + Loud noise when AC is on,Check AC compressor clutch operation,Clutch engages properly,Inspect AC compressor for leaks or damage,Intact compressor
+11,Air Conditioning System,AC Condenser,Warm air from AC vents,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,Warm air from AC vents,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,No leaks
+11,Air Conditioning System,AC Condenser,Warm air from AC vents,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,Warm air from AC vents,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,No leaks
+11,Air Conditioning System,AC Condenser,AC system not cooling,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,AC system not cooling,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,No leaks
+11,Air Conditioning System,AC Condenser,AC system not cooling,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,AC system not cooling,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,No leaks
+11,Air Conditioning System,AC Condenser,Warm air from AC vents + AC system not cooling,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,Warm air from AC vents + AC system not cooling,Inspect AC condenser for debris or blockage,Debris/blockage present,Check for leaks in AC condenser,No leaks
+11,Air Conditioning System,AC Condenser,Warm air from AC vents + AC system not cooling,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,Leaking condenser
+11,Air Conditioning System,AC Condenser,Warm air from AC vents + AC system not cooling,Inspect AC condenser for debris or blockage,Clean/clear condenser,Check for leaks in AC condenser,No leaks
+12,Air Conditioning System,AC Evaporator,Musty odor from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Good sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Good sensor
+12,Air Conditioning System,AC Evaporator,Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Good sensor
+12,Air Conditioning System,AC Evaporator,Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Good sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents + Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents + Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Mold/mildew present,Check AC evaporator temperature sensor,Good sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents + Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Faulty sensor
+12,Air Conditioning System,AC Evaporator,Musty odor from vents + Weak airflow from vents,Inspect AC evaporator for mold or mildew buildup,Clean evaporator,Check AC evaporator temperature sensor,Good sensor
+13,Air Conditioning System,AC Recharge,Warm air from vents,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Warm air from vents,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,No leaks
+13,Air Conditioning System,AC Recharge,Warm air from vents,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Warm air from vents,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,No leaks
+13,Air Conditioning System,AC Recharge,Low AC system pressure,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Low AC system pressure,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,No leaks
+13,Air Conditioning System,AC Recharge,Low AC system pressure,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Low AC system pressure,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,No leaks
+13,Air Conditioning System,AC Recharge,Warm air from vents + Low AC system pressure,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Warm air from vents + Low AC system pressure,Check AC system pressure with gauge,Low pressure,Inspect for leaks in AC system,No leaks
+13,Air Conditioning System,AC Recharge,Warm air from vents + Low AC system pressure,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,Leaking system
+13,Air Conditioning System,AC Recharge,Warm air from vents + Low AC system pressure,Check AC system pressure with gauge,Normal pressure,Inspect for leaks in AC system,No leaks
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Components working properly
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Components working properly
+14,Air Conditioning System,Air Conditioning Diagnosis,Unusual noise from AC system,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,Unusual noise from AC system,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Components working properly
+14,Air Conditioning System,Air Conditioning Diagnosis,Unusual noise from AC system,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,Unusual noise from AC system,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Components working properly
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working + Unusual noise from AC system,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working + Unusual noise from AC system,Perform AC system diagnostic scan,Error codes present,Check AC system components for proper operation,Components working properly
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working + Unusual noise from AC system,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Component failure
+14,Air Conditioning System,Air Conditioning Diagnosis,AC system not working + Unusual noise from AC system,Perform AC system diagnostic scan,No error codes,Check AC system components for proper operation,Components working properly
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Clear intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Clear intake
+15,Air Conditioning System,Cabin Air Filter,Reduced airflow from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Reduced airflow from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Clear intake
+15,Air Conditioning System,Cabin Air Filter,Reduced airflow from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Reduced airflow from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Clear intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents + Reduced airflow from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents + Reduced airflow from vents,Inspect and replace cabin air filter,Dirty/clogged filter,Check for debris in cabin air intake,Clear intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents + Reduced airflow from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Debris in intake
+15,Air Conditioning System,Cabin Air Filter,Musty odor from vents + Reduced airflow from vents,Inspect and replace cabin air filter,Clean/new filter,Check for debris in cabin air intake,Clear intake
+18,Cooling System,Coolant/Antifreeze,Engine overheating,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Engine overheating,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,No leaks
+18,Cooling System,Coolant/Antifreeze,Engine overheating,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Engine overheating,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,No leaks
+18,Cooling System,Coolant/Antifreeze,Coolant leaks under the vehicle,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Coolant leaks under the vehicle,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,No leaks
+18,Cooling System,Coolant/Antifreeze,Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,No leaks
+18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,No leaks
+18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses
+18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,No leaks
+20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Thermostat functioning properly
+20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Thermostat functioning properly
+20,Cooling System,Engine Cooling System,Temperature gauge in red zone,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Temperature gauge in red zone,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Thermostat functioning properly
+20,Cooling System,Engine Cooling System,Temperature gauge in red zone,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Temperature gauge in red zone,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Thermostat functioning properly
+20,Cooling System,Engine Cooling System,Engine overheating + Temperature gauge in red zone,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Engine overheating + Temperature gauge in red zone,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Thermostat functioning properly
+20,Cooling System,Engine Cooling System,Engine overheating + Temperature gauge in red zone,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Faulty thermostat
+20,Cooling System,Engine Cooling System,Engine overheating + Temperature gauge in red zone,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Thermostat functioning properly
+21,Cooling System,Heater Core,No heat from vents,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,No heat from vents,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Good coolant flow
+21,Cooling System,Heater Core,No heat from vents,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,No heat from vents,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Good coolant flow
+21,Cooling System,Heater Core,Sweet smell in cabin,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,Sweet smell in cabin,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Good coolant flow
+21,Cooling System,Heater Core,Sweet smell in cabin,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,Sweet smell in cabin,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Good coolant flow
+21,Cooling System,Heater Core,No heat from vents + Sweet smell in cabin,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,No heat from vents + Sweet smell in cabin,Inspect heater core for leaks,Leaking heater core,Check coolant flow through heater core,Good coolant flow
+21,Cooling System,Heater Core,No heat from vents + Sweet smell in cabin,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Restricted flow
+21,Cooling System,Heater Core,No heat from vents + Sweet smell in cabin,Inspect heater core for leaks,No leaks detected,Check coolant flow through heater core,Good coolant flow
+22,Cooling System,Heater Hose,Coolant odor in cabin,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Coolant odor in cabin,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,No leaks found
+22,Cooling System,Heater Hose,Coolant odor in cabin,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Coolant odor in cabin,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,No leaks found
+22,Cooling System,Heater Hose,Visible coolant leak under vehicle,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Visible coolant leak under vehicle,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,No leaks found
+22,Cooling System,Heater Hose,Visible coolant leak under vehicle,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Visible coolant leak under vehicle,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,No leaks found
+22,Cooling System,Heater Hose,Coolant odor in cabin + Visible coolant leak under vehicle,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Coolant odor in cabin + Visible coolant leak under vehicle,Inspect heater hose connections,Loose/damaged connections,Pressure test heater hoses,No leaks found
+22,Cooling System,Heater Hose,Coolant odor in cabin + Visible coolant leak under vehicle,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,Leaking hose detected
+22,Cooling System,Heater Hose,Coolant odor in cabin + Visible coolant leak under vehicle,Inspect heater hose connections,Secure/intact connections,Pressure test heater hoses,No leaks found
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Sufficient/clean gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Low/dirty gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Sufficient/clean gear oil
+26,Drivetrain,Bevel Gears,Difficulty shifting gears,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Low/dirty gear oil
+26,Drivetrain,Bevel Gears,Difficulty shifting gears,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Sufficient/clean gear oil
+26,Drivetrain,Bevel Gears,Difficulty shifting gears,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Low/dirty gear oil
+26,Drivetrain,Bevel Gears,Difficulty shifting gears,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Sufficient/clean gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain + Difficulty shifting gears,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Low/dirty gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain + Difficulty shifting gears,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Sufficient/clean gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain + Difficulty shifting gears,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Low/dirty gear oil
+26,Drivetrain,Bevel Gears,Whining noise from drivetrain + Difficulty shifting gears,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Sufficient/clean gear oil
+27,Drivetrain,Center Differential,Vehicle binding on turns,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Vehicle binding on turns,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,No excessive play
+27,Drivetrain,Center Differential,Vehicle binding on turns,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Vehicle binding on turns,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,No excessive play
+27,Drivetrain,Center Differential,Noise from drivetrain while turning,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Noise from drivetrain while turning,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,No excessive play
+27,Drivetrain,Center Differential,Noise from drivetrain while turning,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Noise from drivetrain while turning,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,No excessive play
+27,Drivetrain,Center Differential,Vehicle binding on turns + Noise from drivetrain while turning,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Vehicle binding on turns + Noise from drivetrain while turning,Inspect center differential fluid,Low/dirty fluid,Check for excessive play in center differential,No excessive play
+27,Drivetrain,Center Differential,Vehicle binding on turns + Noise from drivetrain while turning,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,Excessive play detected
+27,Drivetrain,Center Differential,Vehicle binding on turns + Noise from drivetrain while turning,Inspect center differential fluid,Clean/sufficient fluid,Check for excessive play in center differential,No excessive play
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Correct tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Correct tension
+28,Drivetrain,Clutch Cable,Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Correct tension
+28,Drivetrain,Clutch Cable,Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Correct tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose + Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose + Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Correct tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose + Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Incorrect tension
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose + Difficulty engaging gears,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Correct tension
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Sufficient/clean fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Sufficient/clean fluid
+29,Drivetrain,Clutch Slave Cylinder,Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Sufficient/clean fluid
+29,Drivetrain,Clutch Slave Cylinder,Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Sufficient/clean fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy + Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy + Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Sufficient/clean fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy + Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Low/dirty fluid
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy + Fluid leak near clutch pedal,Check clutch slave cylinder for leaks,No leaks detected,Inspect clutch fluid level and condition,Sufficient/clean fluid
+30,Drivetrain,Differential,Whining noise from rear end,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Whining noise from rear end,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Bearings in good condition
+30,Drivetrain,Differential,Whining noise from rear end,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Whining noise from rear end,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Bearings in good condition
+30,Drivetrain,Differential,Vehicle vibration at high speeds,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Vehicle vibration at high speeds,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Bearings in good condition
+30,Drivetrain,Differential,Vehicle vibration at high speeds,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Vehicle vibration at high speeds,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Bearings in good condition
+30,Drivetrain,Differential,Whining noise from rear end + Vehicle vibration at high speeds,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Whining noise from rear end + Vehicle vibration at high speeds,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Bearings in good condition
+30,Drivetrain,Differential,Whining noise from rear end + Vehicle vibration at high speeds,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Worn bearings
+30,Drivetrain,Differential,Whining noise from rear end + Vehicle vibration at high speeds,Inspect differential fluid level and condition,Clean/sufficient fluid,Check for differential bearing wear,Bearings in good condition
+31,Drivetrain,Live Axle,Axle noise while turning,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Axle noise while turning,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Bearings in good condition
+31,Drivetrain,Live Axle,Axle noise while turning,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Axle noise while turning,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Bearings in good condition
+31,Drivetrain,Live Axle,Vehicle leans to one side,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Vehicle leans to one side,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Bearings in good condition
+31,Drivetrain,Live Axle,Vehicle leans to one side,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Vehicle leans to one side,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Bearings in good condition
+31,Drivetrain,Live Axle,Axle noise while turning + Vehicle leans to one side,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Axle noise while turning + Vehicle leans to one side,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Bearings in good condition
+31,Drivetrain,Live Axle,Axle noise while turning + Vehicle leans to one side,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Worn bearings
+31,Drivetrain,Live Axle,Axle noise while turning + Vehicle leans to one side,Inspect live axle for cracks or bending,Axle is intact,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Loud noise from rear axle,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Loud noise from rear axle,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Loud noise from rear axle,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Loud noise from rear axle,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps + Loud noise from rear axle,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps + Loud noise from rear axle,Inspect rigid axle for cracks or damage,Cracked/damaged axle,Check axle bearings for wear,Bearings in good condition
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps + Loud noise from rear axle,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Worn bearings
+32,Drivetrain,Rigid Axle,Vehicle bounces over bumps + Loud noise from rear axle,Inspect rigid axle for cracks or damage,Axle in good condition,Check axle bearings for wear,Bearings in good condition
+33,Drivetrain,Slushbox,Transmission slipping,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Transmission slipping,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,No leaks detected
+33,Drivetrain,Slushbox,Transmission slipping,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Transmission slipping,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,No leaks detected
+33,Drivetrain,Slushbox,Delay in gear engagement,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Delay in gear engagement,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,No leaks detected
+33,Drivetrain,Slushbox,Delay in gear engagement,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Delay in gear engagement,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,No leaks detected
+33,Drivetrain,Slushbox,Transmission slipping + Delay in gear engagement,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Transmission slipping + Delay in gear engagement,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission for leaks,No leaks detected
+33,Drivetrain,Slushbox,Transmission slipping + Delay in gear engagement,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,Leaking transmission
+33,Drivetrain,Slushbox,Transmission slipping + Delay in gear engagement,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission for leaks,No leaks detected
+36,Electrical System,Battery Replacement,Engine cranks slowly,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Clean terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Clean terminals
+36,Electrical System,Battery Replacement,Clicking sound when starting,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Clicking sound when starting,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Clean terminals
+36,Electrical System,Battery Replacement,Clicking sound when starting,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Clicking sound when starting,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Clean terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly + Clicking sound when starting,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly + Clicking sound when starting,Test battery voltage,Low voltage,Inspect battery terminals for corrosion,Clean terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly + Clicking sound when starting,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Corroded terminals
+36,Electrical System,Battery Replacement,Engine cranks slowly + Clicking sound when starting,Test battery voltage,Sufficient voltage,Inspect battery terminals for corrosion,Clean terminals
+37,Electrical System,Charging System,Battery warning light on,Test alternator output,Low output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Battery warning light on,Test alternator output,Low output,Check alternator belt tension,Properly tensioned belt
+37,Electrical System,Charging System,Battery warning light on,Test alternator output,Normal output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Battery warning light on,Test alternator output,Normal output,Check alternator belt tension,Properly tensioned belt
+37,Electrical System,Charging System,Dim headlights,Test alternator output,Low output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Dim headlights,Test alternator output,Low output,Check alternator belt tension,Properly tensioned belt
+37,Electrical System,Charging System,Dim headlights,Test alternator output,Normal output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Dim headlights,Test alternator output,Normal output,Check alternator belt tension,Properly tensioned belt
+37,Electrical System,Charging System,Battery warning light on + Dim headlights,Test alternator output,Low output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Battery warning light on + Dim headlights,Test alternator output,Low output,Check alternator belt tension,Properly tensioned belt
+37,Electrical System,Charging System,Battery warning light on + Dim headlights,Test alternator output,Normal output,Check alternator belt tension,Loose belt
+37,Electrical System,Charging System,Battery warning light on + Dim headlights,Test alternator output,Normal output,Check alternator belt tension,Properly tensioned belt
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Sensor working properly
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Sensor working properly
+38,Electrical System,Check Engine Light Diagnosis,Poor engine performance,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Poor engine performance,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Sensor working properly
+38,Electrical System,Check Engine Light Diagnosis,Poor engine performance,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Poor engine performance,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Sensor working properly
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on + Poor engine performance,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on + Poor engine performance,Scan for diagnostic trouble codes (DTCs),DTCs present,Check sensors related to DTCs,Sensor working properly
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on + Poor engine performance,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Faulty sensor
+38,Electrical System,Check Engine Light Diagnosis,Check engine light on + Poor engine performance,Scan for diagnostic trouble codes (DTCs),No DTCs,Check sensors related to DTCs,Sensor working properly
+39,Electrical System,Door Window Motor,Window does not move,Test power to window motor,No power,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window does not move,Test power to window motor,No power,Inspect window regulator for damage,Regulator intact
+39,Electrical System,Door Window Motor,Window does not move,Test power to window motor,Power present,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window does not move,Test power to window motor,Power present,Inspect window regulator for damage,Regulator intact
+39,Electrical System,Door Window Motor,Window moves intermittently,Test power to window motor,No power,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window moves intermittently,Test power to window motor,No power,Inspect window regulator for damage,Regulator intact
+39,Electrical System,Door Window Motor,Window moves intermittently,Test power to window motor,Power present,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window moves intermittently,Test power to window motor,Power present,Inspect window regulator for damage,Regulator intact
+39,Electrical System,Door Window Motor,Window does not move + Window moves intermittently,Test power to window motor,No power,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window does not move + Window moves intermittently,Test power to window motor,No power,Inspect window regulator for damage,Regulator intact
+39,Electrical System,Door Window Motor,Window does not move + Window moves intermittently,Test power to window motor,Power present,Inspect window regulator for damage,Damaged regulator
+39,Electrical System,Door Window Motor,Window does not move + Window moves intermittently,Test power to window motor,Power present,Inspect window regulator for damage,Regulator intact
+40,Electrical System,Door Window Regulator,Window off track,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window off track,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Properly aligned window
+40,Electrical System,Door Window Regulator,Window off track,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window off track,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Properly aligned window
+40,Electrical System,Door Window Regulator,Window stuck in one position,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window stuck in one position,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Properly aligned window
+40,Electrical System,Door Window Regulator,Window stuck in one position,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window stuck in one position,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Properly aligned window
+40,Electrical System,Door Window Regulator,Window off track + Window stuck in one position,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window off track + Window stuck in one position,Inspect window regulator mechanism,Mechanism jammed,Check window alignment in tracks,Properly aligned window
+40,Electrical System,Door Window Regulator,Window off track + Window stuck in one position,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Misaligned window
+40,Electrical System,Door Window Regulator,Window off track + Window stuck in one position,Inspect window regulator mechanism,Mechanism functioning,Check window alignment in tracks,Properly aligned window
+41,Electrical System,Headlamp Bulb,Headlight not working,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Headlight not working,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Clean socket
+41,Electrical System,Headlamp Bulb,Headlight not working,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Headlight not working,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Clean socket
+41,Electrical System,Headlamp Bulb,Dim headlight,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Dim headlight,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Clean socket
+41,Electrical System,Headlamp Bulb,Dim headlight,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Dim headlight,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Clean socket
+41,Electrical System,Headlamp Bulb,Headlight not working + Dim headlight,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Headlight not working + Dim headlight,Inspect headlamp bulb for filament condition,Burnt out filament,Check headlamp socket for corrosion,Clean socket
+41,Electrical System,Headlamp Bulb,Headlight not working + Dim headlight,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Corroded socket
+41,Electrical System,Headlamp Bulb,Headlight not working + Dim headlight,Inspect headlamp bulb for filament condition,Filament intact,Check headlamp socket for corrosion,Clean socket
+42,Electrical System,Ignition Distributor Cap,Engine misfires,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Engine misfires,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Rotor in good condition
+42,Electrical System,Ignition Distributor Cap,Engine misfires,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Engine misfires,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Rotor in good condition
+42,Electrical System,Ignition Distributor Cap,Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Rotor in good condition
+42,Electrical System,Ignition Distributor Cap,Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Rotor in good condition
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Rotor in good condition
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Worn rotor
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cap in good condition,Check distributor rotor for wear,Rotor in good condition
+43,Electrical System,Ignition Wire Set,Engine misfires,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Engine misfires,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Intact boots
+43,Electrical System,Ignition Wire Set,Engine misfires,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Engine misfires,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Intact boots
+43,Electrical System,Ignition Wire Set,Poor fuel economy,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Poor fuel economy,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Intact boots
+43,Electrical System,Ignition Wire Set,Poor fuel economy,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Poor fuel economy,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Intact boots
+43,Electrical System,Ignition Wire Set,Engine misfires + Poor fuel economy,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Engine misfires + Poor fuel economy,Test ignition wires for continuity,Broken wire,Inspect spark plug boots for damage,Intact boots
+43,Electrical System,Ignition Wire Set,Engine misfires + Poor fuel economy,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Damaged boots
+43,Electrical System,Ignition Wire Set,Engine misfires + Poor fuel economy,Test ignition wires for continuity,Wires intact,Inspect spark plug boots for damage,Intact boots
+44,Electrical System,Power Door Lock Actuator,Door lock not responding,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Clear mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Clear mechanism
+44,Electrical System,Power Door Lock Actuator,Clicking sound from door,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Clicking sound from door,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Clear mechanism
+44,Electrical System,Power Door Lock Actuator,Clicking sound from door,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Clicking sound from door,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Clear mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding + Clicking sound from door,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding + Clicking sound from door,Test power to door lock actuator,No power,Inspect actuator mechanism for obstruction,Clear mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding + Clicking sound from door,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Obstructed mechanism
+44,Electrical System,Power Door Lock Actuator,Door lock not responding + Clicking sound from door,Test power to door lock actuator,Power present,Inspect actuator mechanism for obstruction,Clear mechanism
+45,Electrical System,Starter Motor,Engine does not crank,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Engine does not crank,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Brushes in good condition
+45,Electrical System,Starter Motor,Engine does not crank,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Engine does not crank,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Brushes in good condition
+45,Electrical System,Starter Motor,Clicking sound when key is turned,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Clicking sound when key is turned,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Brushes in good condition
+45,Electrical System,Starter Motor,Clicking sound when key is turned,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Clicking sound when key is turned,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Brushes in good condition
+45,Electrical System,Starter Motor,Engine does not crank + Clicking sound when key is turned,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Engine does not crank + Clicking sound when key is turned,Test starter motor solenoid,Faulty solenoid,Inspect starter motor brushes for wear,Brushes in good condition
+45,Electrical System,Starter Motor,Engine does not crank + Clicking sound when key is turned,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Worn brushes
+45,Electrical System,Starter Motor,Engine does not crank + Clicking sound when key is turned,Test starter motor solenoid,Solenoid working properly,Inspect starter motor brushes for wear,Brushes in good condition
+48,Emissions System,Canister Purge Valve,Check engine light on,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Check engine light on,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,No leaks
+48,Emissions System,Canister Purge Valve,Check engine light on,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Check engine light on,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,No leaks
+48,Emissions System,Canister Purge Valve,Rough idle,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Rough idle,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,No leaks
+48,Emissions System,Canister Purge Valve,Rough idle,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Rough idle,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,No leaks
+48,Emissions System,Canister Purge Valve,Check engine light on + Rough idle,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Check engine light on + Rough idle,Test canister purge valve operation,Valve stuck open/closed,Check for leaks in purge valve hoses,No leaks
+48,Emissions System,Canister Purge Valve,Check engine light on + Rough idle,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,Leaking hoses
+48,Emissions System,Canister Purge Valve,Check engine light on + Rough idle,Test canister purge valve operation,Valve operates correctly,Check for leaks in purge valve hoses,No leaks
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,High efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,High efficiency
+49,Emissions System,Catalytic Converter,Check engine light on,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Check engine light on,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,High efficiency
+49,Emissions System,Catalytic Converter,Check engine light on,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Check engine light on,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,High efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust + Check engine light on,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust + Check engine light on,Inspect catalytic converter for physical damage,Damaged converter,Check catalytic converter efficiency,High efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust + Check engine light on,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,Low efficiency
+49,Emissions System,Catalytic Converter,Rotten egg smell from exhaust + Check engine light on,Inspect catalytic converter for physical damage,Converter intact,Check catalytic converter efficiency,High efficiency
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Intact canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Intact canister
+50,Emissions System,Charcoal Canister,Check engine light on,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Check engine light on,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Intact canister
+50,Emissions System,Charcoal Canister,Check engine light on,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Check engine light on,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Intact canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle + Check engine light on,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle + Check engine light on,Test charcoal canister purge valve,Valve stuck open/closed,Inspect canister for cracks or damage,Intact canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle + Check engine light on,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Cracked/damaged canister
+50,Emissions System,Charcoal Canister,Fuel odor from vehicle + Check engine light on,Test charcoal canister purge valve,Valve operates correctly,Inspect canister for cracks or damage,Intact canister
+51,Emissions System,Exhaust Manifold,Loud exhaust noise,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Good gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Good gasket
+51,Emissions System,Exhaust Manifold,Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Good gasket
+51,Emissions System,Exhaust Manifold,Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Good gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise + Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise + Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Cracked/leaking manifold,Check exhaust manifold gasket for leaks,Good gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise + Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Leaking gasket
+51,Emissions System,Exhaust Manifold,Loud exhaust noise + Exhaust smell in cabin,Inspect exhaust manifold for cracks or leaks,Intact manifold,Check exhaust manifold gasket for leaks,Good gasket
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Tight bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Tight bolts
+52,Emissions System,Exhaust Manifold Gasket,Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Tight bolts
+52,Emissions System,Exhaust Manifold Gasket,Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Tight bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise + Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise + Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Leaking gasket,Check exhaust manifold bolts for tightness,Tight bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise + Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Loose bolts
+52,Emissions System,Exhaust Manifold Gasket,Loud exhaust noise + Visible exhaust leaks,Inspect exhaust manifold gasket for leaks,Good gasket,Check exhaust manifold bolts for tightness,Tight bolts
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Sealed cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Sealed cap
+53,Emissions System,Fuel Tank Pressure Sensor,Gas cap warning light,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Gas cap warning light,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Sealed cap
+53,Emissions System,Fuel Tank Pressure Sensor,Gas cap warning light,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Gas cap warning light,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Sealed cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on + Gas cap warning light,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on + Gas cap warning light,Test fuel tank pressure sensor,Faulty sensor,Check fuel tank cap for proper seal,Sealed cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on + Gas cap warning light,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Loose cap
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on + Gas cap warning light,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Sealed cap
+76,Engine Compartment,Air Filter,Decreased engine performance,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Decreased engine performance,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Filter in good condition
+76,Engine Compartment,Air Filter,Decreased engine performance,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Decreased engine performance,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Filter in good condition
+76,Engine Compartment,Air Filter,Black smoke from exhaust,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Black smoke from exhaust,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Filter in good condition
+76,Engine Compartment,Air Filter,Black smoke from exhaust,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Black smoke from exhaust,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Filter in good condition
+76,Engine Compartment,Air Filter,Decreased engine performance + Black smoke from exhaust,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Decreased engine performance + Black smoke from exhaust,Inspect air filter for clogs or dirt,Clogged/dirty filter,Replace air filter if necessary,Filter in good condition
+76,Engine Compartment,Air Filter,Decreased engine performance + Black smoke from exhaust,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Replace filter
+76,Engine Compartment,Air Filter,Decreased engine performance + Black smoke from exhaust,Inspect air filter for clogs or dirt,Clean filter,Replace air filter if necessary,Filter in good condition
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Intact harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Intact harness
+77,Engine Compartment,Engine Control Unit (ECU),Poor fuel economy,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Poor fuel economy,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Intact harness
+77,Engine Compartment,Engine Control Unit (ECU),Poor fuel economy,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Poor fuel economy,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Intact harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires + Poor fuel economy,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires + Poor fuel economy,Check ECU for fault codes,Fault codes present,Inspect ECU wiring harness for damage,Intact harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires + Poor fuel economy,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Damaged harness
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires + Poor fuel economy,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Intact harness
+78,Engine Compartment,Engine Oil,Low oil pressure warning light,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Low oil pressure warning light,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,No leaks detected
+78,Engine Compartment,Engine Oil,Low oil pressure warning light,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Low oil pressure warning light,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,No leaks detected
+78,Engine Compartment,Engine Oil,Loud engine noise,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Loud engine noise,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,No leaks detected
+78,Engine Compartment,Engine Oil,Loud engine noise,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Loud engine noise,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,No leaks detected
+78,Engine Compartment,Engine Oil,Low oil pressure warning light + Loud engine noise,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Low oil pressure warning light + Loud engine noise,Check engine oil level and condition,Low/dirty oil,Inspect for oil leaks,No leaks detected
+78,Engine Compartment,Engine Oil,Low oil pressure warning light + Loud engine noise,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,Oil leaks present
+78,Engine Compartment,Engine Oil,Low oil pressure warning light + Loud engine noise,Check engine oil level and condition,Clean/sufficient oil,Inspect for oil leaks,No leaks detected
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Filter in good condition
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Filter in good condition
+79,Engine Compartment,Fuel Filter,Poor acceleration,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Poor acceleration,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Filter in good condition
+79,Engine Compartment,Fuel Filter,Poor acceleration,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Poor acceleration,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Filter in good condition
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds + Poor acceleration,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds + Poor acceleration,Inspect fuel filter for clogs or debris,Clogged/dirty filter,Replace fuel filter if necessary,Filter in good condition
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds + Poor acceleration,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Replace filter
+79,Engine Compartment,Fuel Filter,Engine stalls at high speeds + Poor acceleration,Inspect fuel filter for clogs or debris,Clean filter,Replace fuel filter if necessary,Filter in good condition
+57,Engine Components,Balance Shaft,Engine vibration,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Engine vibration,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Properly aligned shaft
+57,Engine Components,Balance Shaft,Engine vibration,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Engine vibration,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Properly aligned shaft
+57,Engine Components,Balance Shaft,Rough idle,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Rough idle,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Properly aligned shaft
+57,Engine Components,Balance Shaft,Rough idle,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Rough idle,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Properly aligned shaft
+57,Engine Components,Balance Shaft,Engine vibration + Rough idle,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Engine vibration + Rough idle,Inspect balance shaft for wear or damage,Worn/damaged shaft,Check balance shaft alignment,Properly aligned shaft
+57,Engine Components,Balance Shaft,Engine vibration + Rough idle,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Misaligned shaft
+57,Engine Components,Balance Shaft,Engine vibration + Rough idle,Inspect balance shaft for wear or damage,Shaft in good condition,Check balance shaft alignment,Properly aligned shaft
+58,Engine Components,Boost Pressure,Loss of power,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Loss of power,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+58,Engine Components,Boost Pressure,Loss of power,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Loss of power,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+58,Engine Components,Boost Pressure,Turbo lag,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Turbo lag,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+58,Engine Components,Boost Pressure,Turbo lag,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Turbo lag,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+58,Engine Components,Boost Pressure,Loss of power + Turbo lag,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Loss of power + Turbo lag,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+58,Engine Components,Boost Pressure,Loss of power + Turbo lag,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+58,Engine Components,Boost Pressure,Loss of power + Turbo lag,Check boost pressure with gauge,Normal boost pressure,Inspect intercooler for leaks or damage,Intact intercooler
+59,Engine Components,Diesel Injection Pump,Engine misfires,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+59,Engine Components,Diesel Injection Pump,Black smoke from exhaust,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Black smoke from exhaust,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+59,Engine Components,Diesel Injection Pump,Black smoke from exhaust,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Black smoke from exhaust,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires + Black smoke from exhaust,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires + Black smoke from exhaust,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires + Black smoke from exhaust,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Leaking/clogged injectors
+59,Engine Components,Diesel Injection Pump,Engine misfires + Black smoke from exhaust,Test diesel injection pump pressure,Normal pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Clean plug
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Clean plug
+60,Engine Components,Diesel Glow Plug,Glow plug indicator light stays on,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Glow plug indicator light stays on,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Clean plug
+60,Engine Components,Diesel Glow Plug,Glow plug indicator light stays on,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Glow plug indicator light stays on,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Clean plug
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather + Glow plug indicator light stays on,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather + Glow plug indicator light stays on,Test glow plug resistance,High resistance,Inspect glow plug for carbon buildup,Clean plug
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather + Glow plug indicator light stays on,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Carbon buildup
+60,Engine Components,Diesel Glow Plug,Hard starting in cold weather + Glow plug indicator light stays on,Test glow plug resistance,Normal resistance,Inspect glow plug for carbon buildup,Clean plug
+61,Engine Components,Engine Mounts,Excessive engine movement,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Excessive engine movement,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Tight bolts
+61,Engine Components,Engine Mounts,Excessive engine movement,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Excessive engine movement,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Tight bolts
+61,Engine Components,Engine Mounts,Clunking noise when accelerating,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Clunking noise when accelerating,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Tight bolts
+61,Engine Components,Engine Mounts,Clunking noise when accelerating,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Clunking noise when accelerating,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Tight bolts
+61,Engine Components,Engine Mounts,Excessive engine movement + Clunking noise when accelerating,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Excessive engine movement + Clunking noise when accelerating,Inspect engine mounts for wear or damage,Worn/damaged mounts,Check mounting bolts for tightness,Tight bolts
+61,Engine Components,Engine Mounts,Excessive engine movement + Clunking noise when accelerating,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Loose bolts
+61,Engine Components,Engine Mounts,Excessive engine movement + Clunking noise when accelerating,Inspect engine mounts for wear or damage,Mounts in good condition,Check mounting bolts for tightness,Tight bolts
+62,Engine Components,Exhaust Valve,Engine misfires,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Engine misfires,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+62,Engine Components,Exhaust Valve,Engine misfires,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Engine misfires,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+62,Engine Components,Exhaust Valve,Rough idle,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Rough idle,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+62,Engine Components,Exhaust Valve,Rough idle,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Rough idle,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+62,Engine Components,Exhaust Valve,Engine misfires + Rough idle,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Engine misfires + Rough idle,Inspect exhaust valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+62,Engine Components,Exhaust Valve,Engine misfires + Rough idle,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+62,Engine Components,Exhaust Valve,Engine misfires + Rough idle,Inspect exhaust valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+63,Engine Components,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+63,Engine Components,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+63,Engine Components,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+63,Engine Components,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+63,Engine Components,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+63,Engine Components,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+63,Engine Components,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+64,Engine Components,Idle Air Control Valve,Erratic idle speed,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Clean components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Clean components
+64,Engine Components,Idle Air Control Valve,Stalling at idle,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Stalling at idle,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Clean components
+64,Engine Components,Idle Air Control Valve,Stalling at idle,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Stalling at idle,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Clean components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed + Stalling at idle,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed + Stalling at idle,Test IAC valve for proper operation,Valve stuck open/closed,Clean throttle body and IAC valve,Clean components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed + Stalling at idle,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Dirty components
+64,Engine Components,Idle Air Control Valve,Erratic idle speed + Stalling at idle,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Clean components
+65,Engine Components,Intake Valve,Engine misfires,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Engine misfires,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+65,Engine Components,Intake Valve,Engine misfires,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Engine misfires,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+65,Engine Components,Intake Valve,Rough idle,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Rough idle,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+65,Engine Components,Intake Valve,Rough idle,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Rough idle,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+65,Engine Components,Intake Valve,Engine misfires + Rough idle,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Engine misfires + Rough idle,Inspect intake valve for carbon buildup,Buildup on valve,Check valve clearance,Correct clearance
+65,Engine Components,Intake Valve,Engine misfires + Rough idle,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Incorrect clearance
+65,Engine Components,Intake Valve,Engine misfires + Rough idle,Inspect intake valve for carbon buildup,Clean valve,Check valve clearance,Correct clearance
+66,Engine Components,Oil Pump,Low oil pressure warning light,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Low oil pressure warning light,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+66,Engine Components,Oil Pump,Low oil pressure warning light,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Low oil pressure warning light,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+66,Engine Components,Oil Pump,Engine knocking noise,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Engine knocking noise,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+66,Engine Components,Oil Pump,Engine knocking noise,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Engine knocking noise,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+66,Engine Components,Oil Pump,Low oil pressure warning light + Engine knocking noise,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Low oil pressure warning light + Engine knocking noise,Test oil pressure with gauge,Low oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+66,Engine Components,Oil Pump,Low oil pressure warning light + Engine knocking noise,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Worn/damaged pump
+66,Engine Components,Oil Pump,Low oil pressure warning light + Engine knocking noise,Test oil pressure with gauge,Normal oil pressure,Inspect oil pump for wear or damage,Pump in good condition
+67,Engine Components,Piston Rings,Blue smoke from exhaust,Perform compression test,Low compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Blue smoke from exhaust,Perform compression test,Low compression,Inspect piston rings for wear or damage,Rings in good condition
+67,Engine Components,Piston Rings,Blue smoke from exhaust,Perform compression test,Good compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Blue smoke from exhaust,Perform compression test,Good compression,Inspect piston rings for wear or damage,Rings in good condition
+67,Engine Components,Piston Rings,Loss of engine power,Perform compression test,Low compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Loss of engine power,Perform compression test,Low compression,Inspect piston rings for wear or damage,Rings in good condition
+67,Engine Components,Piston Rings,Loss of engine power,Perform compression test,Good compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Loss of engine power,Perform compression test,Good compression,Inspect piston rings for wear or damage,Rings in good condition
+67,Engine Components,Piston Rings,Blue smoke from exhaust + Loss of engine power,Perform compression test,Low compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Blue smoke from exhaust + Loss of engine power,Perform compression test,Low compression,Inspect piston rings for wear or damage,Rings in good condition
+67,Engine Components,Piston Rings,Blue smoke from exhaust + Loss of engine power,Perform compression test,Good compression,Inspect piston rings for wear or damage,Worn/damaged rings
+67,Engine Components,Piston Rings,Blue smoke from exhaust + Loss of engine power,Perform compression test,Good compression,Inspect piston rings for wear or damage,Rings in good condition
+82,Fuel System,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+82,Fuel System,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Engine misfires,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+82,Fuel System,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+82,Fuel System,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+82,Fuel System,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Irregular spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+82,Fuel System,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Leaking/clogged injector
+82,Fuel System,Fuel Injector,Engine misfires + Poor fuel economy,Test fuel injector spray pattern,Uniform spray pattern,Inspect injector for leaks or clogs,Clean/in-tolerance injector
+83,Fuel System,Fuel Pressure Regulator,Engine stalls,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Correct pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Correct pressure
+83,Fuel System,Fuel Pressure Regulator,Black smoke from exhaust,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Black smoke from exhaust,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Correct pressure
+83,Fuel System,Fuel Pressure Regulator,Black smoke from exhaust,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Black smoke from exhaust,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Correct pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls + Black smoke from exhaust,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls + Black smoke from exhaust,Test fuel pressure regulator operation,Regulator malfunction,Check fuel pressure at regulator,Correct pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls + Black smoke from exhaust,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Low/high pressure
+83,Fuel System,Fuel Pressure Regulator,Engine stalls + Black smoke from exhaust,Test fuel pressure regulator operation,Regulator functions correctly,Check fuel pressure at regulator,Correct pressure
+84,Fuel System,Fuel Pump,Engine sputters at high speeds,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Intact pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Intact pump
+84,Fuel System,Fuel Pump,Loss of power,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Loss of power,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Intact pump
+84,Fuel System,Fuel Pump,Loss of power,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Loss of power,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Intact pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds + Loss of power,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds + Loss of power,Test fuel pump pressure,Low pressure,Inspect fuel pump for leaks or damage,Intact pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds + Loss of power,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Leaking/damaged pump
+84,Fuel System,Fuel Pump,Engine sputters at high speeds + Loss of power,Test fuel pump pressure,Normal pressure,Inspect fuel pump for leaks or damage,Intact pump
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Cap seals properly
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Cap seals properly
+85,Fuel System,Fuel Tank,Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Cap seals properly
+85,Fuel System,Fuel Tank,Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Cap seals properly
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle + Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle + Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Leaking/damaged tank,Check fuel filler cap for seal,Cap seals properly
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle + Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Loose/broken cap
+85,Fuel System,Fuel Tank,Fuel odor inside vehicle + Visible fuel leak under vehicle,Inspect fuel tank for leaks or damage,Tank in good condition,Check fuel filler cap for seal,Cap seals properly
+87,Liquid Systems,Brake Fluid,Soft brake pedal,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Soft brake pedal,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Lines in good condition
+87,Liquid Systems,Brake Fluid,Soft brake pedal,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Soft brake pedal,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Lines in good condition
+87,Liquid Systems,Brake Fluid,Brake warning light on,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Brake warning light on,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Lines in good condition
+87,Liquid Systems,Brake Fluid,Brake warning light on,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Brake warning light on,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Lines in good condition
+87,Liquid Systems,Brake Fluid,Soft brake pedal + Brake warning light on,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Soft brake pedal + Brake warning light on,Check brake fluid level and condition,Low/dirty fluid,Inspect brake lines for leaks,Lines in good condition
+87,Liquid Systems,Brake Fluid,Soft brake pedal + Brake warning light on,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Leaking lines
+87,Liquid Systems,Brake Fluid,Soft brake pedal + Brake warning light on,Check brake fluid level and condition,Clean/sufficient fluid,Inspect brake lines for leaks,Lines in good condition
+88,Liquid Systems,Coolant Reservoir,Engine overheating,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+88,Liquid Systems,Coolant Reservoir,Low coolant warning light,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Low coolant warning light,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+88,Liquid Systems,Coolant Reservoir,Low coolant warning light,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Low coolant warning light,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating + Low coolant warning light,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating + Low coolant warning light,Check coolant level in reservoir,Low coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating + Low coolant warning light,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Cracked/leaking reservoir
+88,Liquid Systems,Coolant Reservoir,Engine overheating + Low coolant warning light,Check coolant level in reservoir,Sufficient coolant level,Inspect reservoir for cracks or leaks,Intact reservoir
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+89,Liquid Systems,Power Steering Fluid,Stiff steering wheel,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Stiff steering wheel,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+89,Liquid Systems,Power Steering Fluid,Stiff steering wheel,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Stiff steering wheel,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning + Stiff steering wheel,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning + Stiff steering wheel,Check power steering fluid level,Low fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning + Stiff steering wheel,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Leaking hoses
+89,Liquid Systems,Power Steering Fluid,Whining noise when turning + Stiff steering wheel,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Hoses in good condition
+90,Liquid Systems,Radiator,Engine overheating,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Engine overheating,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Cap seals properly
+90,Liquid Systems,Radiator,Engine overheating,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Engine overheating,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Cap seals properly
+90,Liquid Systems,Radiator,Coolant leak,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Coolant leak,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Cap seals properly
+90,Liquid Systems,Radiator,Coolant leak,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Coolant leak,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Cap seals properly
+90,Liquid Systems,Radiator,Engine overheating + Coolant leak,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Engine overheating + Coolant leak,Inspect radiator for leaks or damage,Leaking/damaged radiator,Check radiator cap for proper seal,Cap seals properly
+90,Liquid Systems,Radiator,Engine overheating + Coolant leak,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Loose/broken cap
+90,Liquid Systems,Radiator,Engine overheating + Coolant leak,Inspect radiator for leaks or damage,Radiator in good condition,Check radiator cap for proper seal,Cap seals properly
+74,Steering,Steering Noise,Noise when turning steering wheel,Inspect power steering fluid level,Low fluid level,Check power steering pump and hoses for leaks,Leaking pump/hoses
+74,Steering,Steering Noise,Noise when turning steering wheel,Inspect power steering fluid level,Low fluid level,Check power steering pump and hoses for leaks,Pump and hoses in good condition
+74,Steering,Steering Noise,Noise when turning steering wheel,Inspect power steering fluid level,Sufficient fluid level,Check power steering pump and hoses for leaks,Leaking pump/hoses
+74,Steering,Steering Noise,Noise when turning steering wheel,Inspect power steering fluid level,Sufficient fluid level,Check power steering pump and hoses for leaks,Pump and hoses in good condition
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+92,Transmission,Clutch Master Cylinder,Clutch slipping,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Clutch slipping,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+92,Transmission,Clutch Master Cylinder,Clutch slipping,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Clutch slipping,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal + Clutch slipping,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal + Clutch slipping,Check clutch fluid level,Low fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal + Clutch slipping,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Leaking cylinder
+92,Transmission,Clutch Master Cylinder,Soft clutch pedal + Clutch slipping,Check clutch fluid level,Sufficient fluid level,Inspect master cylinder for leaks,Cylinder in good condition
+93,Transmission,Torque Converter,Slipping gears,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Slipping gears,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Clean/sufficient fluid
+93,Transmission,Torque Converter,Slipping gears,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Slipping gears,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Clean/sufficient fluid
+93,Transmission,Torque Converter,Shuddering during acceleration,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Shuddering during acceleration,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Clean/sufficient fluid
+93,Transmission,Torque Converter,Shuddering during acceleration,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Shuddering during acceleration,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Clean/sufficient fluid
+93,Transmission,Torque Converter,Slipping gears + Shuddering during acceleration,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Slipping gears + Shuddering during acceleration,Inspect torque converter for leaks or damage,Leaking/damaged converter,Check transmission fluid level and condition,Clean/sufficient fluid
+93,Transmission,Torque Converter,Slipping gears + Shuddering during acceleration,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Low/dirty fluid
+93,Transmission,Torque Converter,Slipping gears + Shuddering during acceleration,Inspect torque converter for leaks or damage,Converter in good condition,Check transmission fluid level and condition,Clean/sufficient fluid
+94,Transmission,Transmission Fluid,Gears slipping,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Gears slipping,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+94,Transmission,Transmission Fluid,Gears slipping,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Gears slipping,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+94,Transmission,Transmission Fluid,Transmission overheating,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Transmission overheating,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+94,Transmission,Transmission Fluid,Transmission overheating,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Transmission overheating,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+94,Transmission,Transmission Fluid,Gears slipping + Transmission overheating,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Gears slipping + Transmission overheating,Check transmission fluid level and condition,Low/dirty fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+94,Transmission,Transmission Fluid,Gears slipping + Transmission overheating,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+94,Transmission,Transmission Fluid,Gears slipping + Transmission overheating,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Pan/seals in good condition
+95,Transmission,Transmission Filter,Delayed shifting,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Delayed shifting,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Filter in good condition
+95,Transmission,Transmission Filter,Delayed shifting,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Delayed shifting,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Filter in good condition
+95,Transmission,Transmission Filter,Transmission slipping,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Transmission slipping,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Filter in good condition
+95,Transmission,Transmission Filter,Transmission slipping,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Transmission slipping,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Filter in good condition
+95,Transmission,Transmission Filter,Delayed shifting + Transmission slipping,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Delayed shifting + Transmission slipping,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Filter in good condition
+95,Transmission,Transmission Filter,Delayed shifting + Transmission slipping,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Replace filter
+95,Transmission,Transmission Filter,Delayed shifting + Transmission slipping,Inspect transmission filter for clogs or debris,Clean filter,Replace transmission filter if necessary,Filter in good condition
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+97,Wheels & Tires,Wheel Bearing,Uneven tire wear,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Uneven tire wear,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+97,Wheels & Tires,Wheel Bearing,Uneven tire wear,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Uneven tire wear,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels + Uneven tire wear,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels + Uneven tire wear,Check wheel bearing for play,Loose/worn bearing,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels + Uneven tire wear,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Damaged/corroded bearing
+97,Wheels & Tires,Wheel Bearing,Grinding noise from wheels + Uneven tire wear,Check wheel bearing for play,Bearing in good condition,Inspect bearing for signs of damage or corrosion,Clean/intact bearing
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),Low tire pressure,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),Low tire pressure,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),Low tire pressure,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),Low tire pressure,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on + Low tire pressure,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on + Low tire pressure,Check tire pressures with gauge,Low/high pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on + Low tire pressure,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on + Low tire pressure,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Clean/intact sensors
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Bearings in good condition
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Bearings in good condition
+99,Wheels & Tires,Wheel Hub,Wheel wobbling,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Wheel wobbling,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Bearings in good condition
+99,Wheels & Tires,Wheel Hub,Wheel wobbling,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Wheel wobbling,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Bearings in good condition
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning + Wheel wobbling,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning + Wheel wobbling,Inspect wheel hub for play or bearing noise,Loose/worn hub,Check wheel bearings for wear,Bearings in good condition
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning + Wheel wobbling,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Worn bearings
+99,Wheels & Tires,Wheel Hub,Clicking or popping noise when turning + Wheel wobbling,Inspect wheel hub for play or bearing noise,Hub in good condition,Check wheel bearings for wear,Bearings in good condition

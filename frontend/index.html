@@ -58,6 +58,7 @@
         <div id="result" class="empty">Envía un diagnóstico para ver la clasificación.</div>
       </div>
     </div>
+    <datalist id="cat-suggestions"></datalist>
   </section>
 
   <!-- HISTORIAL -->
@@ -72,7 +73,7 @@
       </div>
       <div class="table-wrap">
         <table id="hist-table">
-          <thead><tr><th>#</th><th>Fecha</th><th>Síntomas</th><th>Pruebas</th><th>Predicción</th><th>Conf.</th><th>Modelo</th></tr></thead>
+          <thead><tr><th>#</th><th>Fecha</th><th>Síntomas</th><th>Pruebas</th><th>Predicción (IA)</th><th>Resultado Real</th><th>Conf.</th><th>Modelo</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -93,25 +94,26 @@
   <section id="tab-train" class="panel">
     <div class="grid-2">
       <div class="card">
-        <h2>1 · Enviar archivo de entrenamiento</h2>
-        <p class="hint">Acepta <b>.csv</b> con columnas <code>category, symptoms, step_1, result_1, step_2, result_2</code>
-          (opcional <code>subcategory</code>, <code>component_id</code>) o el <b>.json</b> con el formato original del dataset.</p>
+        <h2>1 · Cargar archivo CSV a la base de datos</h2>
+        <p class="hint">Acepta únicamente archivos <b>.csv</b> con columnas <code>category, symptoms, step_1, result_1, step_2, result_2</code>
+          (opcional <code>subcategory</code>, <code>component_id</code>). Cada fila se valida y se guarda en la base de datos (sin archivos en disco).</p>
         <form id="upload-form">
-          <input type="file" id="file-input" accept=".csv,.json" required>
-          <button class="btn primary" type="submit">Subir y validar</button>
+          <input type="file" id="file-input" accept=".csv" required>
+          <button class="btn primary" type="submit">Cargar CSV</button>
         </form>
         <div id="upload-msg" class="msg"></div>
-        <h3>Archivos subidos</h3>
+        <div id="upload-summary"></div>
+        <h3>Historial de cargas CSV</h3>
         <div class="table-wrap">
-          <table id="files-table"><thead><tr><th>#</th><th>Archivo</th><th>Tipo</th><th>Filas</th><th>Categorías</th><th>Subido</th></tr></thead><tbody></tbody></table>
+          <table id="files-table"><thead><tr><th>#</th><th>Archivo</th><th class="num">Enviadas</th><th class="num">Cargadas</th><th class="num">Duplicadas</th><th class="num">Inválidas</th><th class="num">Categorías</th><th>Subido</th></tr></thead><tbody></tbody></table>
         </div>
       </div>
       <div class="card">
-        <h2>2 · Reentrenar el modelo</h2>
-        <p class="hint">Entrena una nueva versión con el dataset base + los archivos subidos. Tarda unos segundos.</p>
-        <label class="check"><input type="checkbox" id="opt-uploaded" checked> Incluir archivos subidos</label>
+        <h2>2 · Entrenar / Reentrenar el modelo</h2>
+        <div id="db-stats" class="note">Cargando estado de la base de datos…</div>
+        <p class="hint">Entrena una nueva versión usando todos los registros almacenados en la base de datos. Tarda unos segundos.</p>
         <label class="check"><input type="checkbox" id="opt-activate" checked> Activar la nueva versión al terminar</label>
-        <button class="btn primary" id="btn-retrain">Reentrenar modelo</button>
+        <button class="btn primary" id="btn-retrain">Entrenar modelo</button>
         <div id="retrain-msg" class="msg"></div>
         <div id="retrain-result"></div>
       </div>

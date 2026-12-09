@@ -52,6 +52,7 @@ class Prediction(Base):
     step_2: Mapped[str] = mapped_column(Text, nullable=False, default="")
     result_2: Mapped[str] = mapped_column(Text, nullable=False, default="")
     predicted_category: Mapped[str] = mapped_column(String(100), nullable=False)
+    actual_category: Mapped[str | None] = mapped_column(String(100), nullable=True, default=None)
     confidence: Mapped[float] = mapped_column(Float, nullable=False)
     top_predictions: Mapped[list] = mapped_column(JSON, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, default=_now, index=True)
@@ -60,20 +61,44 @@ class Prediction(Base):
 
 
 class TrainingFile(Base):
-    """Archivos de entrenamiento enviados por el usuario."""
+    """Registro de cargas de CSV realizadas desde la UI (los datos se guardan en training_records)."""
     __tablename__ = "training_files"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     original_name: Mapped[str] = mapped_column(String(255), nullable=False)
-    stored_path: Mapped[str] = mapped_column(String(500), nullable=False)
-    file_format: Mapped[str] = mapped_column(String(10), nullable=False)  # 'csv' | 'json'
+    stored_path: Mapped[str] = mapped_column(String(500), nullable=False, default="")
+    file_format: Mapped[str] = mapped_column(String(10), nullable=False, default="csv")
     rows_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    total_rows: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    duplicate_rows: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    invalid_rows: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
     categories_count: Mapped[int] = mapped_column(Integer, nullable=False)
     uploaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, default=_now)
 
     models: Mapped[list[ModelVersion]] = relationship(
         secondary="model_training_files", back_populates="files"
     )
+    records: Mapped[list["TrainingRecord"]] = relationship(back_populates="upload")
+
+
+class TrainingRecord(Base):
+    """Registros de entrenamiento almacenados directamente en la base de datos (sin archivos)."""
+    __tablename__ = "training_records"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    upload_id: Mapped[int | None] = mapped_column(ForeignKey("training_files.id"), nullable=True, index=True)
+    component_id: Mapped[int] = mapped_column(Integer, nullable=False, default=1)
+    category: Mapped[str] = mapped_column(String(100), nullable=False, index=True)
+    subcategory: Mapped[str] = mapped_column(String(150), nullable=False, default="")
+    symptoms: Mapped[str] = mapped_column(Text, nullable=False)
+    step_1: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    result_1: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    step_2: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    result_2: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    row_hash: Mapped[str] = mapped_column(String(64), nullable=False, unique=True, index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, default=_now)
+
+    upload: Mapped[TrainingFile | None] = relationship(back_populates="records")
 
 
 class ModelTrainingFile(Base):

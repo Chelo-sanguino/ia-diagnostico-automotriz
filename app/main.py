@@ -8,9 +8,8 @@ from fastapi.staticfiles import StaticFiles
 
 from app import models  # noqa: F401  (registra las tablas)
 from app.config import FRONTEND_DIR
-from app.database import Base, SessionLocal, engine
+from app.database import Base, engine
 from app.routers import api
-from app.services import ensure_initial_model
 
 DESCRIPTION = """
 Servicio de IA que **clasifica el sistema del vehículo afectado** (ABS, refrigeración, combustible, …)
@@ -23,9 +22,7 @@ agrupada por componente (sin fuga de información).
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    Base.metadata.create_all(engine)
-    with SessionLocal() as db:
-        ensure_initial_model(db)  # primer arranque: entrena con el dataset base
+    Base.metadata.create_all(engine)  # BD inicialmente vacía: el 1er entrenamiento se realiza cargando CSV desde la UI
     yield
 
 

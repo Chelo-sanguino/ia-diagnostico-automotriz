@@ -1,6 +1,9 @@
 """Carga, validación y preparación de datos (fases 1 y 2 de CRISP-ML(Q))."""
 from __future__ import annotations
 
+import csv
+import hashlib
+import io
 import json
 from pathlib import Path
 
@@ -10,10 +13,96 @@ from app.config import MIN_COMPONENTS_PER_CLASS
 
 REQUIRED_COLUMNS = ["category", "symptoms", "step_1", "result_1", "step_2", "result_2"]
 TEXT_COLUMNS = REQUIRED_COLUMNS + ["subcategory"]
+_NULL_TOKENS = {"", "nan", "null", "none", "na", "n/a"}
 
 
 class DatasetError(ValueError):
     """El archivo de entrenamiento no cumple el formato esperado."""
+
+
+def compute_row_hash(
+    category: str, symptoms: str, step_1: str, result_1: str, step_2: str, result_2: str
+) -> str:
+    """Hash determinista para detectar filas duplicadas en la base de datos."""
+    payload = json.dumps(
+        [category.strip(), symptoms.strip(), step_1.strip(), result_1.strip(), step_2.strip(), result_2.strip()],
+        ensure_ascii=False,
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def parse_csv_rows(content: bytes) -> tuple[list[dict], int, int]:
+    """Lee un CSV en memoria y valida fila por fila.
+
+    Retorna ``(valid_rows, total_rows, invalid_rows)``.
+    Cada elemento de ``valid_rows`` contiene los campos normalizados y ``row_hash``.
+    """
+    try:
+        text = content.decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise DatasetError(f"No se pudo decodificar el archivo CSV en UTF-8: {exc}") from exc
+
+    reader = csv.reader(io.StringIO(text))
+    try:
+        raw_headers = next(reader)
+    except StopIteration as exc:
+        raise DatasetError("El archivo CSV está vacío.") from exc
+
+    headers = [h.strip() for h in raw_headers]
+    missing = [c for c in REQUIRED_COLUMNS if c not in headers]
+    if missing:
+        raise DatasetError(
+            f"Faltan columnas obligatorias: {', '.join(missing)}. "
+            f"Se requieren: {', '.join(REQUIRED_COLUMNS)} (opcionales: component_id, subcategory)."
+        )
+
+    valid_rows: list[dict] = []
+    total_rows = 0
+    invalid_rows = 0
+
+    for raw_row in reader:
+        if not raw_row:
+            continue
+        total_rows += 1
+        if len(raw_row) != len(headers):
+            invalid_rows += 1
+            continue
+
+        row = dict(zip(headers, raw_row))
+        category = (row.get("category") or "").strip()
+        symptoms = (row.get("symptoms") or "").strip()
+        step_1 = (row.get("step_1") or "").strip()
+        result_1 = (row.get("result_1") or "").strip()
+        step_2 = (row.get("step_2") or "").strip()
+        result_2 = (row.get("result_2") or "").strip()
+        subcategory = (row.get("subcategory") or "").strip()
+        raw_comp = (row.get("component_id") or "").strip()
+
+        if category.lower() in _NULL_TOKENS or symptoms.lower() in _NULL_TOKENS or len(symptoms) < 3:
+            invalid_rows += 1
+            continue
+
+        step_1_n = "" if step_1.lower() in _NULL_TOKENS else step_1
+        result_1_n = "" if result_1.lower() in _NULL_TOKENS else result_1
+        step_2_n = "" if step_2.lower() in _NULL_TOKENS else step_2
+        result_2_n = "" if result_2.lower() in _NULL_TOKENS else result_2
+
+        valid_rows.append({
+            "category": category,
+            "subcategory": "" if subcategory.lower() in _NULL_TOKENS else subcategory,
+            "symptoms": symptoms,
+            "step_1": step_1_n,
+            "result_1": result_1_n,
+            "step_2": step_2_n,
+            "result_2": result_2_n,
+            "raw_component_id": "" if raw_comp.lower() in _NULL_TOKENS else raw_comp,
+            "row_hash": compute_row_hash(category, symptoms, step_1_n, result_1_n, step_2_n, result_2_n),
+        })
+
+    if total_rows == 0:
+        raise DatasetError("El archivo CSV no contiene filas de datos.")
+
+    return valid_rows, total_rows, invalid_rows
 
 
 def json_to_dataframe(raw: list[dict]) -> pd.DataFrame:
