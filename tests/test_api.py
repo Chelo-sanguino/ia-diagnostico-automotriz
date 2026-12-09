@@ -10,6 +10,21 @@ SAMPLE = {
 }
 
 
+def _ensure_seeded(client):
+    """Permite ejecutar pruebas que requieren datos/modelo de forma independiente."""
+    stats = client.get("/api/v1/training-stats").json()
+    if stats["total_records"] == 0:
+        csv_bytes = (BASE_DIR / "data" / "automotive_faults_tabular.csv").read_bytes()
+        up = client.post(
+            "/api/v1/training-files",
+            files={"file": ("automotive_faults_tabular.csv", io.BytesIO(csv_bytes), "text/csv")},
+        )
+        assert up.status_code == 201
+    if not stats["has_active_model"]:
+        rt = client.post("/api/v1/retrain", json={"activate": True})
+        assert rt.status_code == 200
+
+
 def test_health(client):
     assert client.get("/health").json() == {"status": "ok"}
 
@@ -60,6 +75,7 @@ def test_first_csv_upload_and_initial_training(client):
 
 
 def test_incremental_csv_validation_duplicates_and_retrain(client):
+    _ensure_seeded(client)
     before_stats = client.get("/api/v1/training-stats").json()
     initial_total = before_stats["total_records"]
 
@@ -102,6 +118,7 @@ def test_incremental_csv_validation_duplicates_and_retrain(client):
 
 
 def test_predict_actual_result_and_history(client):
+    _ensure_seeded(client)
     new_case = {
         "symptoms": "Loud metallic grinding noise from front wheel when braking",
         "step_1": "Inspect brake pads and ABS ring", "result_1": "Worn pads and cracked tone ring",
@@ -138,6 +155,7 @@ def test_predict_validation(client):
 
 
 def test_metrics(client):
+    _ensure_seeded(client)
     m = client.get("/api/v1/metrics").json()
     assert 0 < m["f1_macro"] <= 1 and 0 < m["accuracy"] <= 1
     assert "ABS System" in m["classes"]
@@ -146,6 +164,7 @@ def test_metrics(client):
 
 
 def test_examples(client):
+    _ensure_seeded(client)
     ex = client.get("/api/v1/examples?n=3").json()
     assert len(ex) == 3 and "symptoms" in ex[0]
 

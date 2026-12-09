@@ -216,7 +216,7 @@ def get_training_stats(db: Session) -> dict:
 def retrain(db: Session, include_uploaded: bool = True, activate: bool = True) -> tuple[ModelVersion, ModelVersion | None, list[TrainingFile]]:
     with _lock:
         previous = get_active_model(db)
-        rows = list(db.scalars(select(TrainingRecord).order_by(TrainingRecord.id)))
+        rows = list(db.scalars(select(TrainingRecord).order_by(TrainingRecord.id))) if include_uploaded else []
         confirmed = list(
             db.scalars(
                 select(Prediction)
@@ -225,7 +225,12 @@ def retrain(db: Session, include_uploaded: bool = True, activate: bool = True) -
             )
         )
         if not rows and not confirmed:
-            raise DatasetError("No hay registros de entrenamiento en la base de datos. Cargue un archivo CSV primero.")
+            msg = (
+                "No hay registros de entrenamiento en la base de datos. Cargue un archivo CSV primero."
+                if include_uploaded
+                else "No hay predicciones confirmadas suficientes para entrenar sin los registros cargados."
+            )
+            raise DatasetError(msg)
 
         seen_hashes: set[str] = {r.row_hash for r in rows}
         data = [{
@@ -239,6 +244,7 @@ def retrain(db: Session, include_uploaded: bool = True, activate: bool = True) -
             "result_2": r.result_2,
         } for r in rows]
 
+        fb_comp_map: dict[str, int] = {}
         for p in confirmed:
             actual = (p.actual_category or "").strip()
             if not actual:
@@ -247,8 +253,11 @@ def retrain(db: Session, include_uploaded: bool = True, activate: bool = True) -
             if h in seen_hashes:
                 continue
             seen_hashes.add(h)
+            comp_key = f"{actual}|{p.step_1}"
+            if comp_key not in fb_comp_map:
+                fb_comp_map[comp_key] = 1_000_000_000 + len(fb_comp_map) + 1
             data.append({
-                "component_id": 1_000_000_000 + p.id,
+                "component_id": fb_comp_map[comp_key],
                 "category": actual,
                 "subcategory": "",
                 "symptoms": p.symptoms,
@@ -262,7 +271,7 @@ def retrain(db: Session, include_uploaded: bool = True, activate: bool = True) -
 
         has_models = (db.scalar(select(func.count()).select_from(ModelVersion)) or 0) > 0
         source = "retrain" if has_models else "initial"
-        files = list(db.scalars(select(TrainingFile).order_by(TrainingFile.id)))
+        files = list(db.scalars(select(TrainingFile).order_by(TrainingFile.id))) if include_uploaded else []
         result = train_model(df)
         mv = register_version(db, result, source=source, files=files, activate=activate)
         return mv, previous, files
