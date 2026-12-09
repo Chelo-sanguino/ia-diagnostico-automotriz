@@ -47,6 +47,8 @@ def parse_csv_rows(content: bytes) -> tuple[list[dict], int, int]:
         raw_headers = next(reader)
     except StopIteration as exc:
         raise DatasetError("El archivo CSV está vacío.") from exc
+    except csv.Error as exc:
+        raise DatasetError(f"Error de formato en el CSV: {exc}") from exc
 
     headers = [h.strip() for h in raw_headers]
     missing = [c for c in REQUIRED_COLUMNS if c not in headers]
@@ -60,44 +62,47 @@ def parse_csv_rows(content: bytes) -> tuple[list[dict], int, int]:
     total_rows = 0
     invalid_rows = 0
 
-    for raw_row in reader:
-        if not raw_row:
-            continue
-        total_rows += 1
-        if len(raw_row) != len(headers):
-            invalid_rows += 1
-            continue
+    try:
+        for raw_row in reader:
+            if not raw_row:
+                continue
+            total_rows += 1
+            if len(raw_row) != len(headers):
+                invalid_rows += 1
+                continue
 
-        row = dict(zip(headers, raw_row))
-        category = (row.get("category") or "").strip()
-        symptoms = (row.get("symptoms") or "").strip()
-        step_1 = (row.get("step_1") or "").strip()
-        result_1 = (row.get("result_1") or "").strip()
-        step_2 = (row.get("step_2") or "").strip()
-        result_2 = (row.get("result_2") or "").strip()
-        subcategory = (row.get("subcategory") or "").strip()
-        raw_comp = (row.get("component_id") or "").strip()
+            row = dict(zip(headers, raw_row))
+            category = (row.get("category") or "").strip()
+            symptoms = (row.get("symptoms") or "").strip()
+            step_1 = (row.get("step_1") or "").strip()
+            result_1 = (row.get("result_1") or "").strip()
+            step_2 = (row.get("step_2") or "").strip()
+            result_2 = (row.get("result_2") or "").strip()
+            subcategory = (row.get("subcategory") or "").strip()
+            raw_comp = (row.get("component_id") or "").strip()
 
-        if category.lower() in _NULL_TOKENS or symptoms.lower() in _NULL_TOKENS or len(symptoms) < 3:
-            invalid_rows += 1
-            continue
+            if category.lower() in _NULL_TOKENS or symptoms.lower() in _NULL_TOKENS or len(symptoms) < 3:
+                invalid_rows += 1
+                continue
 
-        step_1_n = "" if step_1.lower() in _NULL_TOKENS else step_1
-        result_1_n = "" if result_1.lower() in _NULL_TOKENS else result_1
-        step_2_n = "" if step_2.lower() in _NULL_TOKENS else step_2
-        result_2_n = "" if result_2.lower() in _NULL_TOKENS else result_2
+            step_1_n = "" if step_1.lower() in _NULL_TOKENS else step_1
+            result_1_n = "" if result_1.lower() in _NULL_TOKENS else result_1
+            step_2_n = "" if step_2.lower() in _NULL_TOKENS else step_2
+            result_2_n = "" if result_2.lower() in _NULL_TOKENS else result_2
 
-        valid_rows.append({
-            "category": category,
-            "subcategory": "" if subcategory.lower() in _NULL_TOKENS else subcategory,
-            "symptoms": symptoms,
-            "step_1": step_1_n,
-            "result_1": result_1_n,
-            "step_2": step_2_n,
-            "result_2": result_2_n,
-            "raw_component_id": "" if raw_comp.lower() in _NULL_TOKENS else raw_comp,
-            "row_hash": compute_row_hash(category, symptoms, step_1_n, result_1_n, step_2_n, result_2_n),
-        })
+            valid_rows.append({
+                "category": category,
+                "subcategory": "" if subcategory.lower() in _NULL_TOKENS else subcategory,
+                "symptoms": symptoms,
+                "step_1": step_1_n,
+                "result_1": result_1_n,
+                "step_2": step_2_n,
+                "result_2": result_2_n,
+                "raw_component_id": "" if raw_comp.lower() in _NULL_TOKENS else raw_comp,
+                "row_hash": compute_row_hash(category, symptoms, step_1_n, result_1_n, step_2_n, result_2_n),
+            })
+    except csv.Error as exc:
+        raise DatasetError(f"Error de formato en el CSV: {exc}") from exc
 
     if total_rows == 0:
         raise DatasetError("El archivo CSV no contiene filas de datos.")
