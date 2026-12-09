@@ -2,8 +2,6 @@
 from __future__ import annotations
 
 import random
-import re
-import uuid
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile
@@ -11,10 +9,10 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app import schemas, services
-from app.config import BASE_DATASET, MAX_UPLOAD_BYTES, UPLOAD_DIR
+from app.config import MAX_UPLOAD_BYTES
 from app.database import get_db
-from app.ml.data import DatasetError, load_base_dataset
-from app.models import ModelVersion, Prediction, TrainingFile
+from app.ml.data import DatasetError
+from app.models import ModelVersion, Prediction, TrainingFile, TrainingRecord
 
 router = APIRouter(prefix="/api/v1")
 
@@ -24,7 +22,8 @@ router = APIRouter(prefix="/api/v1")
     summary="Enviar datos al modelo y obtener la clasificación",
     description="Recibe los síntomas y los resultados de dos pasos de diagnóstico y devuelve el "
                 "sistema del vehículo más probable (ABS, Cooling, Fuel, …) con su probabilidad y el top-3. "
-                "La consulta queda registrada en el historial.",
+                "La consulta queda registrada en el historial con el resultado generado por la IA y "
+                "el resultado real (opcional).",
 )
 def predict(body: schemas.PredictRequest, db: Session = Depends(get_db)):
     try:
@@ -32,9 +31,25 @@ def predict(body: schemas.PredictRequest, db: Session = Depends(get_db)):
     except RuntimeError as exc:
         raise HTTPException(503, str(exc))
     return schemas.PredictResponse(
-        id=row.id, predicted_category=row.predicted_category, confidence=row.confidence,
-        top_predictions=row.top_predictions, model_version=row.model_version_id, created_at=row.created_at,
+        id=row.id, predicted_category=row.predicted_category, actual_category=row.actual_category,
+        confidence=row.confidence, top_predictions=row.top_predictions,
+        model_version=row.model_version_id, created_at=row.created_at,
     )
+
+
+@router.patch(
+    "/predictions/{prediction_id}", response_model=schemas.PredictionOut, tags=["Predicción"],
+    summary="Registrar o actualizar el resultado real de una predicción",
+    description="Permite al usuario ingresar el resultado real (categoría confirmada) para una predicción.",
+    responses={404: {"model": schemas.ErrorOut}},
+)
+def update_prediction_actual(prediction_id: int, body: schemas.PredictionActualUpdate, db: Session = Depends(get_db)):
+    try:
+        return services.update_prediction_actual(db, prediction_id, body.actual_category)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc))
+    except LookupError as exc:
+        raise HTTPException(404, str(exc))
 
 
 @router.get(
@@ -77,10 +92,9 @@ def metrics(db: Session = Depends(get_db)):
 
 @router.post(
     "/retrain", response_model=schemas.RetrainResponse, tags=["Modelo"],
-    summary="Solicitar el reentrenamiento del modelo",
-    description="Entrena una nueva versión con el dataset base + los archivos subidos en "
-                "`/training-files`. Genera nuevas métricas, guarda la versión y (opcionalmente) la activa. "
-                "Tarda unos segundos.",
+    summary="Entrenar o reentrenar el modelo desde la base de datos",
+    description="Entrena una nueva versión usando todos los registros almacenados en la base de datos "
+                "(`training_records`). Genera nuevas métricas, guarda la versión y (opcionalmente) la activa.",
     responses={422: {"model": schemas.ErrorOut}},
 )
 def retrain(body: schemas.RetrainRequest = schemas.RetrainRequest(), db: Session = Depends(get_db)):
@@ -96,33 +110,35 @@ def retrain(body: schemas.RetrainRequest = schemas.RetrainRequest(), db: Session
 
 
 @router.post(
-    "/training-files", response_model=schemas.TrainingFileOut, status_code=201, tags=["Entrenamiento"],
-    summary="Enviar un archivo de entrenamiento",
-    description="Sube un `.csv` (columnas: category, symptoms, step_1, result_1, step_2, result_2; "
-                "opcionales: subcategory, component_id) o un `.json` con el formato original del dataset. "
-                "El archivo se valida y queda disponible para el próximo `/retrain`.",
+    "/training-files", response_model=schemas.TrainingUploadOut, status_code=201, tags=["Entrenamiento"],
+    summary="Cargar un CSV de entrenamiento a la base de datos",
+    description="Recibe un `.csv` (columnas: category, symptoms, step_1, result_1, step_2, result_2; "
+                "opcionales: subcategory, component_id), lo valida fila por fila sin guardar archivos en disco, "
+                "descarta filas inválidas y duplicadas respecto a la base de datos, e inserta las filas nuevas.",
     responses={422: {"model": schemas.ErrorOut}, 413: {"model": schemas.ErrorOut}},
 )
 def upload_training_file(file: UploadFile = File(...), db: Session = Depends(get_db)):
     name = Path(file.filename or "").name
     suffix = Path(name).suffix.lower()
-    if suffix not in (".csv", ".json"):
-        raise HTTPException(422, "Formato no soportado: use .csv o .json")
+    if suffix != ".csv":
+        raise HTTPException(422, "Formato no soportado: solo se aceptan archivos .csv")
     content = file.file.read(MAX_UPLOAD_BYTES + 1)
     if len(content) > MAX_UPLOAD_BYTES:
         raise HTTPException(413, "El archivo supera el límite de 10 MB")
-    safe = re.sub(r"[^A-Za-z0-9._-]", "_", name)
-    stored = UPLOAD_DIR / f"{uuid.uuid4().hex[:8]}_{safe}"
-    stored.write_bytes(content)
     try:
-        return services.validate_and_store_upload(db, name, stored)
+        return services.ingest_csv_to_db(db, name, content)
     except DatasetError as exc:
-        stored.unlink(missing_ok=True)
         raise HTTPException(422, str(exc))
 
 
+@router.get("/training-stats", response_model=schemas.TrainingStatsOut, tags=["Entrenamiento"],
+            summary="Estadísticas de registros de entrenamiento en la base de datos")
+def training_stats(db: Session = Depends(get_db)):
+    return services.get_training_stats(db)
+
+
 @router.get("/training-files", response_model=list[schemas.TrainingFileOut], tags=["Entrenamiento"],
-            summary="Listar archivos de entrenamiento subidos")
+            summary="Historial de cargas CSV procesadas")
 def list_training_files(db: Session = Depends(get_db)):
     return db.scalars(select(TrainingFile).order_by(TrainingFile.id.desc())).all()
 
@@ -146,10 +162,25 @@ def activate_model(model_id: int, db: Session = Depends(get_db)):
 
 
 @router.get("/examples", response_model=list[schemas.ExampleOut], tags=["Predicción"],
-            summary="Ejemplos reales del dataset para probar la predicción")
-def examples(n: int = Query(5, ge=1, le=20)):
-    df = load_base_dataset(BASE_DATASET)
-    cols = ["category", "subcategory", "symptoms", "step_1", "result_1", "step_2", "result_2"]
-    sample = df[cols].drop_duplicates(subset=["category", "subcategory"]).to_dict("records")
+            summary="Ejemplos reales de la base de datos para probar la predicción")
+def examples(n: int = Query(5, ge=1, le=20), db: Session = Depends(get_db)):
+    rows = list(db.scalars(select(TrainingRecord).limit(500)))
+    if not rows:
+        return []
+    seen: set[tuple[str, str]] = set()
+    sample: list[dict] = []
+    for r in rows:
+        key = (r.category, r.subcategory)
+        if key not in seen:
+            seen.add(key)
+            sample.append({
+                "category": r.category,
+                "subcategory": r.subcategory,
+                "symptoms": r.symptoms,
+                "step_1": r.step_1,
+                "result_1": r.result_1,
+                "step_2": r.step_2,
+                "result_2": r.result_2,
+            })
     random.shuffle(sample)
     return sample[:n]

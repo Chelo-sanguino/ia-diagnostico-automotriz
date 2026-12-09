@@ -2,7 +2,7 @@
 from datetime import datetime
 from typing import Any, Optional
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
 class PredictRequest(BaseModel):
@@ -15,6 +15,9 @@ class PredictRequest(BaseModel):
                         examples=["Inspect wiring to ABS module"])
     result_2: str = Field("", max_length=300, description="Resultado del segundo paso.",
                           examples=["Good wiring"])
+    actual_category: Optional[str] = Field(
+        None, max_length=100, description="Resultado real ingresado por el usuario (opcional)."
+    )
 
 
 class TopPrediction(BaseModel):
@@ -24,11 +27,24 @@ class TopPrediction(BaseModel):
 
 class PredictResponse(BaseModel):
     id: int
-    predicted_category: str = Field(..., description="Sistema del vehículo más probable.")
+    predicted_category: str = Field(..., description="Sistema del vehículo más probable (generado por la IA).")
+    actual_category: Optional[str] = Field(None, description="Resultado real ingresado por el usuario.")
     confidence: float = Field(..., ge=0, le=1, description="Probabilidad de la clase predicha.")
     top_predictions: list[TopPrediction]
     model_version: int
     created_at: datetime
+
+
+class PredictionActualUpdate(BaseModel):
+    actual_category: str = Field(..., min_length=1, max_length=100, description="Resultado real ingresado por el usuario.")
+
+    @field_validator("actual_category")
+    @classmethod
+    def _must_not_be_blank(cls, v: str) -> str:
+        cleaned = v.strip()
+        if not cleaned:
+            raise ValueError("El resultado real no puede estar vacío.")
+        return cleaned
 
 
 class PredictionOut(BaseModel):
@@ -41,6 +57,7 @@ class PredictionOut(BaseModel):
     step_2: str
     result_2: str
     predicted_category: str
+    actual_category: Optional[str] = None
     confidence: float
     top_predictions: list[TopPrediction]
     model_version_id: int
@@ -96,8 +113,26 @@ class TrainingFileOut(BaseModel):
     original_name: str
     file_format: str
     rows_count: int
+    total_rows: int = 0
+    duplicate_rows: int = 0
+    invalid_rows: int = 0
     categories_count: int
     uploaded_at: datetime
+
+
+class TrainingUploadOut(TrainingFileOut):
+    inserted_rows: int
+    previous_in_db: int
+    total_in_db: int
+    message: str
+
+
+class TrainingStatsOut(BaseModel):
+    total_records: int
+    confirmed_predictions: int = 0
+    categories_count: int
+    categories: list[str]
+    has_active_model: bool
 
 
 class RetrainResponse(BaseModel):

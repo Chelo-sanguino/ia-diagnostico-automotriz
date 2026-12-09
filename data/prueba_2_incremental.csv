@@ -1,0 +1,323 @@
+component_id,category,subcategory,symptoms,step_1,result_1,step_2,result_2
+7,ABS System,Brake Pad,Squealing brakes,Check brake pad thickness,Worn pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Squealing brakes,Check brake pad thickness,Worn pads,Inspect brake pad condition,Good condition pads
+7,ABS System,Brake Pad,Squealing brakes,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Squealing brakes,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Good condition pads
+7,ABS System,Brake Pad,Brake pedal pulsation,Check brake pad thickness,Worn pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Brake pedal pulsation,Check brake pad thickness,Worn pads,Inspect brake pad condition,Good condition pads
+7,ABS System,Brake Pad,Brake pedal pulsation,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Brake pedal pulsation,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Good condition pads
+7,ABS System,Brake Pad,Squealing brakes + Brake pedal pulsation,Check brake pad thickness,Worn pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Squealing brakes + Brake pedal pulsation,Check brake pad thickness,Worn pads,Inspect brake pad condition,Good condition pads
+7,ABS System,Brake Pad,Squealing brakes + Brake pedal pulsation,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Worn/damaged pads
+7,ABS System,Brake Pad,Squealing brakes + Brake pedal pulsation,Check brake pad thickness,Sufficient thickness pads,Inspect brake pad condition,Good condition pads
+8,ABS System,Brake Rotor,Brake pedal pulsation,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+8,ABS System,Brake Rotor,Steering wheel vibration,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Steering wheel vibration,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+8,ABS System,Brake Rotor,Steering wheel vibration,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Steering wheel vibration,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation + Steering wheel vibration,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation + Steering wheel vibration,Measure brake rotor thickness,Thin rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation + Steering wheel vibration,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Scored/warped rotor
+8,ABS System,Brake Rotor,Brake pedal pulsation + Steering wheel vibration,Measure brake rotor thickness,Sufficient thickness rotor,Inspect brake rotor for scoring or warping,Smooth rotor
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Smooth drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Smooth drum
+9,ABS System,Brake Shoe & Drum,Brake dragging,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Brake dragging,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Smooth drum
+9,ABS System,Brake Shoe & Drum,Brake dragging,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Brake dragging,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Smooth drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal + Brake dragging,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal + Brake dragging,Inspect brake shoes for wear,Worn shoes,Check brake drum for scoring or cracks,Smooth drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal + Brake dragging,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Scored/cracked drum
+9,ABS System,Brake Shoe & Drum,Spongy brake pedal + Brake dragging,Inspect brake shoes for wear,Good condition shoes,Check brake drum for scoring or cracks,Smooth drum
+16,Air Conditioning System,Heater Blower Motor,No air from vents,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,No air from vents,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Clean/intact motor
+16,Air Conditioning System,Heater Blower Motor,No air from vents,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,No air from vents,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Clean/intact motor
+16,Air Conditioning System,Heater Blower Motor,Loud noise from HVAC system,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,Loud noise from HVAC system,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Clean/intact motor
+16,Air Conditioning System,Heater Blower Motor,Loud noise from HVAC system,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,Loud noise from HVAC system,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Clean/intact motor
+16,Air Conditioning System,Heater Blower Motor,No air from vents + Loud noise from HVAC system,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,No air from vents + Loud noise from HVAC system,Test blower motor operation,Motor not running,Inspect blower motor for debris or damage,Clean/intact motor
+16,Air Conditioning System,Heater Blower Motor,No air from vents + Loud noise from HVAC system,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Debris/damage present
+16,Air Conditioning System,Heater Blower Motor,No air from vents + Loud noise from HVAC system,Test blower motor operation,Motor running properly,Inspect blower motor for debris or damage,Clean/intact motor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Good condition resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Good condition resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Good condition resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Good condition resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic + HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic + HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor failure,Inspect resistor for overheating or burn marks,Good condition resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic + HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Overheated/burned resistor
+17,Air Conditioning System,Heater Blower Motor Resistor,HVAC fan speed erratic + HVAC fan only works on certain settings,Test blower motor resistor continuity,Resistor working properly,Inspect resistor for overheating or burn marks,Good condition resistor
+23,Cooling System,Radiator/Cooling Fan,Engine overheating,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Faulty motor/relay
+23,Cooling System,Radiator/Cooling Fan,Engine overheating,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Motor/relay functioning properly
+23,Cooling System,Radiator/Cooling Fan,Engine overheating,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Faulty motor/relay
+23,Cooling System,Radiator/Cooling Fan,Engine overheating,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Motor/relay functioning properly
+23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Faulty motor/relay
+23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Motor/relay functioning properly
+23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Faulty motor/relay
+34,Drivetrain,Universal Joint,Driveline vibration,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Properly aligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Properly aligned driveline
+34,Drivetrain,Universal Joint,Clunking noise when shifting,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Clunking noise when shifting,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Properly aligned driveline
+34,Drivetrain,Universal Joint,Clunking noise when shifting,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Clunking noise when shifting,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Properly aligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration + Clunking noise when shifting,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration + Clunking noise when shifting,Inspect universal joint for wear or play,Worn/play detected,Check driveline alignment,Properly aligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration + Clunking noise when shifting,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Misaligned driveline
+34,Drivetrain,Universal Joint,Driveline vibration + Clunking noise when shifting,Inspect universal joint for wear or play,Joint in good condition,Check driveline alignment,Properly aligned driveline
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Clean/sufficient fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Clean/sufficient fluid
+35,Drivetrain,Viscous Coupling,Noise from drivetrain while turning,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Noise from drivetrain while turning,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Clean/sufficient fluid
+35,Drivetrain,Viscous Coupling,Noise from drivetrain while turning,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Noise from drivetrain while turning,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Clean/sufficient fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns + Noise from drivetrain while turning,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns + Noise from drivetrain while turning,Test viscous coupling operation,Coupling failure,Inspect viscous coupling fluid,Clean/sufficient fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns + Noise from drivetrain while turning,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Low/dirty fluid
+35,Drivetrain,Viscous Coupling,Vehicle binding during turns + Noise from drivetrain while turning,Test viscous coupling operation,Coupling functioning properly,Inspect viscous coupling fluid,Clean/sufficient fluid
+75,Drivetrain,Shaft and Tires,Uneven tire wear,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Uneven tire wear,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+75,Drivetrain,Shaft and Tires,Uneven tire wear,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Uneven tire wear,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+75,Drivetrain,Shaft and Tires,Vibration while driving,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Vibration while driving,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+75,Drivetrain,Shaft and Tires,Vibration while driving,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Vibration while driving,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+75,Drivetrain,Shaft and Tires,Uneven tire wear + Vibration while driving,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Uneven tire wear + Vibration while driving,Inspect shaft for balance and alignment,Imbalanced/misaligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+75,Drivetrain,Shaft and Tires,Uneven tire wear + Vibration while driving,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Low/inappropriate pressure
+75,Drivetrain,Shaft and Tires,Uneven tire wear + Vibration while driving,Inspect shaft for balance and alignment,Properly balanced/aligned shaft,Check tire pressure and condition,Correct tire pressure and condition
+46,Electrical System,Windshield Washer Pump,No washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clean/intact pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clean/intact pump
+46,Electrical System,Windshield Washer Pump,Weak washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,Weak washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clean/intact pump
+46,Electrical System,Windshield Washer Pump,Weak washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,Weak washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clean/intact pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray + Weak washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray + Weak washer fluid spray,Test power to washer pump,No power,Inspect washer pump for clogs or damage,Clean/intact pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray + Weak washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clogged/damaged pump
+46,Electrical System,Windshield Washer Pump,No washer fluid spray + Weak washer fluid spray,Test power to washer pump,Power present,Inspect washer pump for clogs or damage,Clean/intact pump
+47,Electrical System,Wiper Motor,Wipers not working,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers not working,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Intact linkage
+47,Electrical System,Wiper Motor,Wipers not working,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers not working,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Intact linkage
+47,Electrical System,Wiper Motor,Wipers operate intermittently,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers operate intermittently,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Intact linkage
+47,Electrical System,Wiper Motor,Wipers operate intermittently,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers operate intermittently,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Intact linkage
+47,Electrical System,Wiper Motor,Wipers not working + Wipers operate intermittently,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers not working + Wipers operate intermittently,Test power to wiper motor,No power,Inspect wiper motor linkage for wear,Intact linkage
+47,Electrical System,Wiper Motor,Wipers not working + Wipers operate intermittently,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Worn linkage
+47,Electrical System,Wiper Motor,Wipers not working + Wipers operate intermittently,Test power to wiper motor,Power present,Inspect wiper motor linkage for wear,Intact linkage
+71,Electrical System,Horn,No sound when horn button pressed,Check horn fuse,Blown fuse,Test horn relay for operation,Faulty relay
+71,Electrical System,Horn,No sound when horn button pressed,Check horn fuse,Blown fuse,Test horn relay for operation,Relay working properly
+71,Electrical System,Horn,No sound when horn button pressed,Check horn fuse,Fuse intact,Test horn relay for operation,Faulty relay
+71,Electrical System,Horn,No sound when horn button pressed,Check horn fuse,Fuse intact,Test horn relay for operation,Relay working properly
+72,Electrical System,Battery Charging,Battery warning light on,Test battery voltage,Low voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Battery warning light on,Test battery voltage,Low voltage,Inspect alternator for proper operation,Alternator working correctly
+72,Electrical System,Battery Charging,Battery warning light on,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Battery warning light on,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Alternator working correctly
+72,Electrical System,Battery Charging,Low voltage,Test battery voltage,Low voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Low voltage,Test battery voltage,Low voltage,Inspect alternator for proper operation,Alternator working correctly
+72,Electrical System,Battery Charging,Low voltage,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Low voltage,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Alternator working correctly
+72,Electrical System,Battery Charging,Battery warning light on + Low voltage,Test battery voltage,Low voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Battery warning light on + Low voltage,Test battery voltage,Low voltage,Inspect alternator for proper operation,Alternator working correctly
+72,Electrical System,Battery Charging,Battery warning light on + Low voltage,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Faulty alternator
+72,Electrical System,Battery Charging,Battery warning light on + Low voltage,Test battery voltage,Normal voltage,Inspect alternator for proper operation,Alternator working correctly
+54,Emissions System,Knock Sensor,Engine knocking/pinging,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Engine knocking/pinging,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,No misfire codes
+54,Emissions System,Knock Sensor,Engine knocking/pinging,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Engine knocking/pinging,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,No misfire codes
+54,Emissions System,Knock Sensor,Poor fuel economy,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Poor fuel economy,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,No misfire codes
+54,Emissions System,Knock Sensor,Poor fuel economy,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Poor fuel economy,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,No misfire codes
+54,Emissions System,Knock Sensor,Engine knocking/pinging + Poor fuel economy,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Engine knocking/pinging + Poor fuel economy,Test knock sensor operation,Faulty sensor,Inspect for engine misfire codes,No misfire codes
+54,Emissions System,Knock Sensor,Engine knocking/pinging + Poor fuel economy,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,Misfire codes present
+54,Emissions System,Knock Sensor,Engine knocking/pinging + Poor fuel economy,Test knock sensor operation,Sensor working properly,Inspect for engine misfire codes,No misfire codes
+55,Emissions System,M.A.P. Sensor,Check engine light on,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Check engine light on,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+55,Emissions System,M.A.P. Sensor,Check engine light on,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Check engine light on,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+55,Emissions System,M.A.P. Sensor,Rough idle,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Rough idle,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+55,Emissions System,M.A.P. Sensor,Rough idle,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Rough idle,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+55,Emissions System,M.A.P. Sensor,Check engine light on + Rough idle,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Check engine light on + Rough idle,Test M.A.P. sensor voltage,Low voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+55,Emissions System,M.A.P. Sensor,Check engine light on + Rough idle,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Leaking hose
+55,Emissions System,M.A.P. Sensor,Check engine light on + Rough idle,Test M.A.P. sensor voltage,Normal voltage,Inspect M.A.P. sensor vacuum hose,Intact hose
+56,Emissions System,Oxygen Sensor,Check engine light on,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Check engine light on,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+56,Emissions System,Oxygen Sensor,Check engine light on,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Check engine light on,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+56,Emissions System,Oxygen Sensor,Poor fuel economy,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Poor fuel economy,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+56,Emissions System,Oxygen Sensor,Poor fuel economy,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Poor fuel economy,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+56,Emissions System,Oxygen Sensor,Check engine light on + Poor fuel economy,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Check engine light on + Poor fuel economy,Test oxygen sensor voltage,Low voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+56,Emissions System,Oxygen Sensor,Check engine light on + Poor fuel economy,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Damaged wiring
+56,Emissions System,Oxygen Sensor,Check engine light on + Poor fuel economy,Test oxygen sensor voltage,Normal voltage,Inspect oxygen sensor wiring for damage,Intact wiring
+80,Engine Compartment,PCV Valve,Oil leaks,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Oil leaks,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Intact hose
+80,Engine Compartment,PCV Valve,Oil leaks,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Oil leaks,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Intact hose
+80,Engine Compartment,PCV Valve,Rough idle,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Rough idle,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Intact hose
+80,Engine Compartment,PCV Valve,Rough idle,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Rough idle,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Intact hose
+80,Engine Compartment,PCV Valve,Oil leaks + Rough idle,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Oil leaks + Rough idle,Inspect PCV valve for clogs,Clogged valve,Check PCV valve hose for cracks,Intact hose
+80,Engine Compartment,PCV Valve,Oil leaks + Rough idle,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Cracked hose
+80,Engine Compartment,PCV Valve,Oil leaks + Rough idle,Inspect PCV valve for clogs,Valve clear,Check PCV valve hose for cracks,Intact hose
+81,Engine Compartment,Throttle Body,Poor acceleration,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Poor acceleration,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),TPS working correctly
+81,Engine Compartment,Throttle Body,Poor acceleration,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Poor acceleration,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),TPS working correctly
+81,Engine Compartment,Throttle Body,Stalling at idle,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Stalling at idle,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),TPS working correctly
+81,Engine Compartment,Throttle Body,Stalling at idle,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Stalling at idle,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),TPS working correctly
+81,Engine Compartment,Throttle Body,Poor acceleration + Stalling at idle,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Poor acceleration + Stalling at idle,Inspect throttle body for carbon buildup,Buildup present,Test throttle position sensor (TPS),TPS working correctly
+81,Engine Compartment,Throttle Body,Poor acceleration + Stalling at idle,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),Faulty TPS
+81,Engine Compartment,Throttle Body,Poor acceleration + Stalling at idle,Inspect throttle body for carbon buildup,Clean throttle body,Test throttle position sensor (TPS),TPS working correctly
+68,Engine Components,Timing Belt,Engine misfires,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine misfires,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Properly aligned marks
+68,Engine Components,Timing Belt,Engine misfires,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine misfires,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Properly aligned marks
+68,Engine Components,Timing Belt,Engine won't start,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine won't start,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Properly aligned marks
+68,Engine Components,Timing Belt,Engine won't start,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine won't start,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Properly aligned marks
+68,Engine Components,Timing Belt,Engine misfires + Engine won't start,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine misfires + Engine won't start,Inspect timing belt for wear or damage,Worn/damaged belt,Check timing marks for alignment,Properly aligned marks
+68,Engine Components,Timing Belt,Engine misfires + Engine won't start,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Misaligned timing marks
+68,Engine Components,Timing Belt,Engine misfires + Engine won't start,Inspect timing belt for wear or damage,Belt in good condition,Check timing marks for alignment,Properly aligned marks
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Tight bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Tight bolts
+69,Engine Components,Valve Cover Gasket,Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Tight bolts
+69,Engine Components,Valve Cover Gasket,Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Tight bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover + Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover + Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Leaking gasket,Check valve cover bolts for tightness,Tight bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover + Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Loose bolts
+69,Engine Components,Valve Cover Gasket,Oil leak around valve cover + Burning oil smell from engine bay,Inspect valve cover gasket for leaks,Good gasket seal,Check valve cover bolts for tightness,Tight bolts
+70,Engine Components,Fan Belt,Engine overheating,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Engine overheating,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+70,Engine Components,Fan Belt,Engine overheating,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Engine overheating,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+70,Engine Components,Fan Belt,Squealing noise from engine bay,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Squealing noise from engine bay,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+70,Engine Components,Fan Belt,Squealing noise from engine bay,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Squealing noise from engine bay,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+70,Engine Components,Fan Belt,Engine overheating + Squealing noise from engine bay,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Engine overheating + Squealing noise from engine bay,Inspect fan belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+70,Engine Components,Fan Belt,Engine overheating + Squealing noise from engine bay,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+70,Engine Components,Fan Belt,Engine overheating + Squealing noise from engine bay,Inspect fan belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Engine performance issues,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Engine performance issues,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Engine performance issues,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Engine performance issues,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Squealing noise from engine bay,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Squealing noise from engine bay,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Squealing noise from engine bay,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Squealing noise from engine bay,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Engine performance issues + Squealing noise from engine bay,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Engine performance issues + Squealing noise from engine bay,Inspect engine belt for cuts or wear,Cut/worn belt,Check belt tension and alignment,Properly tensioned/aligned belt
+73,Engine Components,Engine Belt,Engine performance issues + Squealing noise from engine bay,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Loose/misaligned belt
+73,Engine Components,Engine Belt,Engine performance issues + Squealing noise from engine bay,Inspect engine belt for cuts or wear,Belt in good condition,Check belt tension and alignment,Properly tensioned/aligned belt
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+86,Fuel System,Throttle Position Sensor,Stalling at idle,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Stalling at idle,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+86,Fuel System,Throttle Position Sensor,Stalling at idle,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Stalling at idle,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration + Stalling at idle,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration + Stalling at idle,Test throttle position sensor (TPS) voltage,Low voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration + Stalling at idle,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Damaged/corroded wiring
+86,Fuel System,Throttle Position Sensor,Engine hesitates on acceleration + Stalling at idle,Test throttle position sensor (TPS) voltage,Normal voltage,Inspect TPS wiring for damage or corrosion,Intact wiring
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+91,Liquid Systems,Windshield Washer Fluid,Weak washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,Weak washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+91,Liquid Systems,Windshield Washer Fluid,Weak washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,Weak washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray + Weak washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray + Weak washer fluid spray,Check washer fluid level,Low fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray + Weak washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Faulty pump
+91,Liquid Systems,Windshield Washer Fluid,No washer fluid spray + Weak washer fluid spray,Check washer fluid level,Sufficient fluid level,Inspect washer fluid pump for operation,Pump operates correctly
+96,Transmission,Transmission Solenoid,Erratic shifting,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Erratic shifting,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Intact wiring
+96,Transmission,Transmission Solenoid,Erratic shifting,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Erratic shifting,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Intact wiring
+96,Transmission,Transmission Solenoid,Transmission won't shift gears,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Transmission won't shift gears,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Intact wiring
+96,Transmission,Transmission Solenoid,Transmission won't shift gears,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Transmission won't shift gears,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Intact wiring
+96,Transmission,Transmission Solenoid,Erratic shifting + Transmission won't shift gears,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Erratic shifting + Transmission won't shift gears,Test transmission solenoids for electrical continuity,Faulty solenoid,Inspect wiring harness for damage or corrosion,Intact wiring
+96,Transmission,Transmission Solenoid,Erratic shifting + Transmission won't shift gears,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Damaged/corroded wiring
+96,Transmission,Transmission Solenoid,Erratic shifting + Transmission won't shift gears,Test transmission solenoids for electrical continuity,Solenoid working correctly,Inspect wiring harness for damage or corrosion,Intact wiring
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Damaged harness
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Damaged cable,Adjust clutch cable tension,Incorrect tension
+64,Engine Components,Idle Air Control Valve,Erratic idle speed + Stalling at idle,Test IAC valve for proper operation,Valve operates correctly,Clean throttle body and IAC valve,Clean components
+89,Liquid Systems,Power Steering Fluid,Stiff steering wheel,Check power steering fluid level,Sufficient fluid level,Inspect power steering hoses for leaks,Leaking hoses
+6,ABS System,Brake Master Cylinder,Spongy brake pedal,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Intact
+30,Drivetrain,Differential,Whining noise from rear end + Vehicle vibration at high speeds,Inspect differential fluid level and condition,Low/dirty fluid,Check for differential bearing wear,Worn bearings
+95,Transmission,Transmission Filter,Delayed shifting,Inspect transmission filter for clogs or debris,Clogged/dirty filter,Replace transmission filter if necessary,Filter in good condition
+6,ABS System,Brake Master Cylinder,Brake fluid leaks,Check brake fluid level in master cylinder,Normal fluid level,Inspect master cylinder for leaks or damage,Leaking/damaged
+53,Emissions System,Fuel Tank Pressure Sensor,Check engine light on + Gas cap warning light,Test fuel tank pressure sensor,Sensor working properly,Check fuel tank cap for proper seal,Sealed cap
+3,ABS System,Brake Booster,Hard brake pedal,Check brake booster vacuum hose,Intact,Test brake booster vacuum pressure,Low vacuum pressure
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Rotor in good condition
+28,Drivetrain,Clutch Cable,Clutch pedal feels loose,Inspect clutch cable for fraying or stretching,Intact cable,Adjust clutch cable tension,Correct tension
+98,Wheels & Tires,Tire Pressure Monitoring System (TPMS),TPMS warning light on + Low tire pressure,Check tire pressures with gauge,Correct pressure,Inspect TPMS sensors for damage or corrosion,Damaged/corroded sensors
+42,Electrical System,Ignition Distributor Cap,Engine misfires + Difficulty starting engine,Inspect distributor cap for cracks or carbon tracks,Cracked/damaged cap,Check distributor rotor for wear,Worn rotor
+58,Engine Components,Boost Pressure,Turbo lag,Check boost pressure with gauge,Low boost pressure,Inspect intercooler for leaks or damage,Leaking/damaged intercooler
+29,Drivetrain,Clutch Slave Cylinder,Clutch pedal feels spongy,Check clutch slave cylinder for leaks,Leaking cylinder,Inspect clutch fluid level and condition,Low/dirty fluid
+94,Transmission,Transmission Fluid,Transmission overheating,Check transmission fluid level and condition,Clean/sufficient fluid,Inspect transmission pan and seals for leaks,Leaking pan/seals
+31,Drivetrain,Live Axle,Axle noise while turning + Vehicle leans to one side,Inspect live axle for cracks or bending,Cracked/bent axle,Check axle bearings for wear,Bearings in good condition
+77,Engine Compartment,Engine Control Unit (ECU),Engine misfires + Poor fuel economy,Check ECU for fault codes,No fault codes,Inspect ECU wiring harness for damage,Damaged harness
+59,Engine Components,Diesel Injection Pump,Engine misfires,Test diesel injection pump pressure,Low pressure,Inspect diesel injectors for leaks or clogs,Clean/in-tolerance injectors
+999,,Test,Engine misfire case 0,Check,OK,Check,OK
+999,,Test,Engine misfire case 1,Check,OK,Check,OK
+999,,Test,Engine misfire case 2,Check,OK,Check,OK
+999,,Test,Engine misfire case 3,Check,OK,Check,OK
+999,,Test,Engine misfire case 4,Check,OK,Check,OK
+999,ABS System,Test,,Check,OK,Check,OK
+999,ABS System,Test,,Check,OK,Check,OK
+999,ABS System,Test,,Check,OK,Check,OK
+999,ABS System,Test,,Check,OK,Check,OK
+999,ABS System,Test,,Check,OK,Check,OK
+999,ABS System,BadRow
+999,ABS System,BadRow
+999,ABS System,BadRow
+999,ABS System,BadRow
+999,ABS System,BadRow

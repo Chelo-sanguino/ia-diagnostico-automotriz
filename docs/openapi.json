@@ -12,7 +12,7 @@
           "Predicción"
         ],
         "summary": "Enviar datos al modelo y obtener la clasificación",
-        "description": "Recibe los síntomas y los resultados de dos pasos de diagnóstico y devuelve el sistema del vehículo más probable (ABS, Cooling, Fuel, …) con su probabilidad y el top-3. La consulta queda registrada en el historial.",
+        "description": "Recibe los síntomas y los resultados de dos pasos de diagnóstico y devuelve el sistema del vehículo más probable (ABS, Cooling, Fuel, …) con su probabilidad y el top-3. La consulta queda registrada en el historial con el resultado generado por la IA y el resultado real (opcional).",
         "operationId": "predict_api_v1_predict_post",
         "requestBody": {
           "content": {
@@ -34,6 +34,69 @@
                 }
               }
             }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/predictions/{prediction_id}": {
+      "patch": {
+        "tags": [
+          "Predicción"
+        ],
+        "summary": "Registrar o actualizar el resultado real de una predicción",
+        "description": "Permite al usuario ingresar el resultado real (categoría confirmada) para una predicción.",
+        "operationId": "update_prediction_actual_api_v1_predictions__prediction_id__patch",
+        "parameters": [
+          {
+            "name": "prediction_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Prediction Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PredictionActualUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PredictionOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
           },
           "422": {
             "description": "Validation Error",
@@ -150,8 +213,8 @@
         "tags": [
           "Modelo"
         ],
-        "summary": "Solicitar el reentrenamiento del modelo",
-        "description": "Entrena una nueva versión con el dataset base + los archivos subidos en `/training-files`. Genera nuevas métricas, guarda la versión y (opcionalmente) la activa. Tarda unos segundos.",
+        "summary": "Entrenar o reentrenar el modelo desde la base de datos",
+        "description": "Entrena una nueva versión usando todos los registros almacenados en la base de datos (`training_records`). Genera nuevas métricas, guarda la versión y (opcionalmente) la activa.",
         "operationId": "retrain_api_v1_retrain_post",
         "requestBody": {
           "content": {
@@ -195,7 +258,7 @@
         "tags": [
           "Entrenamiento"
         ],
-        "summary": "Listar archivos de entrenamiento subidos",
+        "summary": "Historial de cargas CSV procesadas",
         "operationId": "list_training_files_api_v1_training_files_get",
         "responses": {
           "200": {
@@ -218,8 +281,8 @@
         "tags": [
           "Entrenamiento"
         ],
-        "summary": "Enviar un archivo de entrenamiento",
-        "description": "Sube un `.csv` (columnas: category, symptoms, step_1, result_1, step_2, result_2; opcionales: subcategory, component_id) o un `.json` con el formato original del dataset. El archivo se valida y queda disponible para el próximo `/retrain`.",
+        "summary": "Cargar un CSV de entrenamiento a la base de datos",
+        "description": "Recibe un `.csv` (columnas: category, symptoms, step_1, result_1, step_2, result_2; opcionales: subcategory, component_id), lo valida fila por fila sin guardar archivos en disco, descarta filas inválidas y duplicadas respecto a la base de datos, e inserta las filas nuevas.",
         "operationId": "upload_training_file_api_v1_training_files_post",
         "requestBody": {
           "content": {
@@ -237,7 +300,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/TrainingFileOut"
+                  "$ref": "#/components/schemas/TrainingUploadOut"
                 }
               }
             }
@@ -258,6 +321,27 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/training-stats": {
+      "get": {
+        "tags": [
+          "Entrenamiento"
+        ],
+        "summary": "Estadísticas de registros de entrenamiento en la base de datos",
+        "operationId": "training_stats_api_v1_training_stats_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrainingStatsOut"
                 }
               }
             }
@@ -347,7 +431,7 @@
         "tags": [
           "Predicción"
         ],
-        "summary": "Ejemplos reales del dataset para probar la predicción",
+        "summary": "Ejemplos reales de la base de datos para probar la predicción",
         "operationId": "examples_api_v1_examples_get",
         "parameters": [
           {
@@ -713,6 +797,19 @@
             "examples": [
               "Good wiring"
             ]
+          },
+          "actual_category": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Actual Category",
+            "description": "Resultado real ingresado por el usuario (opcional)."
           }
         },
         "type": "object",
@@ -730,7 +827,19 @@
           "predicted_category": {
             "type": "string",
             "title": "Predicted Category",
-            "description": "Sistema del vehículo más probable."
+            "description": "Sistema del vehículo más probable (generado por la IA)."
+          },
+          "actual_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Actual Category",
+            "description": "Resultado real ingresado por el usuario."
           },
           "confidence": {
             "type": "number",
@@ -766,6 +875,22 @@
           "created_at"
         ],
         "title": "PredictResponse"
+      },
+      "PredictionActualUpdate": {
+        "properties": {
+          "actual_category": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Actual Category",
+            "description": "Resultado real ingresado por el usuario."
+          }
+        },
+        "type": "object",
+        "required": [
+          "actual_category"
+        ],
+        "title": "PredictionActualUpdate"
       },
       "PredictionHistory": {
         "properties": {
@@ -832,6 +957,17 @@
           "predicted_category": {
             "type": "string",
             "title": "Predicted Category"
+          },
+          "actual_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Actual Category"
           },
           "confidence": {
             "type": "number",
@@ -959,6 +1095,21 @@
             "type": "integer",
             "title": "Rows Count"
           },
+          "total_rows": {
+            "type": "integer",
+            "title": "Total Rows",
+            "default": 0
+          },
+          "duplicate_rows": {
+            "type": "integer",
+            "title": "Duplicate Rows",
+            "default": 0
+          },
+          "invalid_rows": {
+            "type": "integer",
+            "title": "Invalid Rows",
+            "default": 0
+          },
           "categories_count": {
             "type": "integer",
             "title": "Categories Count"
@@ -979,6 +1130,116 @@
           "uploaded_at"
         ],
         "title": "TrainingFileOut"
+      },
+      "TrainingStatsOut": {
+        "properties": {
+          "total_records": {
+            "type": "integer",
+            "title": "Total Records"
+          },
+          "confirmed_predictions": {
+            "type": "integer",
+            "title": "Confirmed Predictions",
+            "default": 0
+          },
+          "categories_count": {
+            "type": "integer",
+            "title": "Categories Count"
+          },
+          "categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Categories"
+          },
+          "has_active_model": {
+            "type": "boolean",
+            "title": "Has Active Model"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_records",
+          "categories_count",
+          "categories",
+          "has_active_model"
+        ],
+        "title": "TrainingStatsOut"
+      },
+      "TrainingUploadOut": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "original_name": {
+            "type": "string",
+            "title": "Original Name"
+          },
+          "file_format": {
+            "type": "string",
+            "title": "File Format"
+          },
+          "rows_count": {
+            "type": "integer",
+            "title": "Rows Count"
+          },
+          "total_rows": {
+            "type": "integer",
+            "title": "Total Rows",
+            "default": 0
+          },
+          "duplicate_rows": {
+            "type": "integer",
+            "title": "Duplicate Rows",
+            "default": 0
+          },
+          "invalid_rows": {
+            "type": "integer",
+            "title": "Invalid Rows",
+            "default": 0
+          },
+          "categories_count": {
+            "type": "integer",
+            "title": "Categories Count"
+          },
+          "uploaded_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Uploaded At"
+          },
+          "inserted_rows": {
+            "type": "integer",
+            "title": "Inserted Rows"
+          },
+          "previous_in_db": {
+            "type": "integer",
+            "title": "Previous In Db"
+          },
+          "total_in_db": {
+            "type": "integer",
+            "title": "Total In Db"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "original_name",
+          "file_format",
+          "rows_count",
+          "categories_count",
+          "uploaded_at",
+          "inserted_rows",
+          "previous_in_db",
+          "total_in_db",
+          "message"
+        ],
+        "title": "TrainingUploadOut"
       },
       "ValidationError": {
         "properties": {

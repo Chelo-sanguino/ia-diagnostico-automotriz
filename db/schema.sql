@@ -39,6 +39,7 @@ CREATE TABLE IF NOT EXISTS predictions (
     step_2             TEXT    NOT NULL DEFAULT '',
     result_2           TEXT    NOT NULL DEFAULT '',
     predicted_category VARCHAR(100) NOT NULL,
+    actual_category    VARCHAR(100),                        -- resultado real ingresado por el usuario
     confidence         REAL    NOT NULL CHECK (confidence BETWEEN 0 AND 1),
     top_predictions    JSON    NOT NULL,                    -- [{category, probability}, ...]
     created_at         DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
@@ -46,16 +47,37 @@ CREATE TABLE IF NOT EXISTS predictions (
 CREATE INDEX IF NOT EXISTS ix_predictions_model_version_id ON predictions (model_version_id);
 CREATE INDEX IF NOT EXISTS ix_predictions_created_at       ON predictions (created_at);
 
--- Archivos de entrenamiento enviados por el usuario
+-- Registro de cargas CSV realizadas desde la UI (los datos viven en training_records)
 CREATE TABLE IF NOT EXISTS training_files (
     id                 INTEGER PRIMARY KEY AUTOINCREMENT,
     original_name      VARCHAR(255) NOT NULL,
-    stored_path        VARCHAR(500) NOT NULL,
-    file_format        VARCHAR(10)  NOT NULL CHECK (file_format IN ('csv', 'json')),
+    stored_path        VARCHAR(500) NOT NULL DEFAULT '',
+    file_format        VARCHAR(10)  NOT NULL DEFAULT 'csv' CHECK (file_format IN ('csv', 'json')),
     rows_count         INTEGER NOT NULL,
+    total_rows         INTEGER NOT NULL DEFAULT 0,
+    duplicate_rows     INTEGER NOT NULL DEFAULT 0,
+    invalid_rows       INTEGER NOT NULL DEFAULT 0,
     categories_count   INTEGER NOT NULL,
     uploaded_at        DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+
+-- Registros de entrenamiento almacenados en la base de datos (NO archivos)
+CREATE TABLE IF NOT EXISTS training_records (
+    id                 INTEGER PRIMARY KEY AUTOINCREMENT,
+    upload_id          INTEGER REFERENCES training_files (id),
+    component_id       INTEGER NOT NULL DEFAULT 1,
+    category           VARCHAR(100) NOT NULL,
+    subcategory        VARCHAR(150) NOT NULL DEFAULT '',
+    symptoms           TEXT    NOT NULL,
+    step_1             TEXT    NOT NULL DEFAULT '',
+    result_1           TEXT    NOT NULL DEFAULT '',
+    step_2             TEXT    NOT NULL DEFAULT '',
+    result_2           TEXT    NOT NULL DEFAULT '',
+    row_hash           VARCHAR(64) NOT NULL UNIQUE,
+    created_at         DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS ix_training_records_category  ON training_records (category);
+CREATE INDEX IF NOT EXISTS ix_training_records_upload_id ON training_records (upload_id);
 
 -- Relación N:M: qué archivos intervinieron en el entrenamiento de cada versión
 CREATE TABLE IF NOT EXISTS model_training_files (

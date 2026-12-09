@@ -215,18 +215,18 @@ component_id,category,subcategory,symptoms,step_1,result_1,step_2,result_2,diagn
 18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Low/dirty coolant,Inspect radiator and hoses for leaks,No leaks,Falla Confirmada
 18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,Leaking radiator/hoses,Falla Confirmada
 18,Cooling System,Coolant/Antifreeze,Engine overheating + Coolant leaks under the vehicle,Check coolant level and condition,Sufficient/clean coolant,Inspect radiator and hoses for leaks,No leaks,Sin Falla / Normal
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Sin Falla / Normal
-19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Sin Falla / Normal
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,Leaking system,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Leaking component found,Falla Confirmada
-19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,No leaks detected,"Inspect radiator, hoses, and water pump for leaks",Components are intact,Sin Falla / Normal
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Sin Falla / Normal"
+"19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Coolant odor in cabin,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Sin Falla / Normal"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,Leaking system,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Leaking component found,Falla Confirmada"
+"19,Cooling System,Coolant Leak Diagnosis,Visible coolant puddle under vehicle + Coolant odor in cabin,Pressure test cooling system,No leaks detected,""Inspect radiator, hoses, and water pump for leaks"",Components are intact,Sin Falla / Normal"
 20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Faulty thermostat,Falla Confirmada
 20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Blocked/damaged radiator,Test thermostat operation,Thermostat functioning properly,Falla Confirmada
 20,Cooling System,Engine Cooling System,Engine overheating,Check radiator for blockage or damage,Clear/intact radiator,Test thermostat operation,Faulty thermostat,Falla Confirmada
@@ -270,36 +270,36 @@ component_id,category,subcategory,symptoms,step_1,result_1,step_2,result_2,diagn
 23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Faulty motor/relay,Falla Confirmada
 23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Motor/relay functioning properly,Falla Confirmada
 23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Faulty motor/relay,Falla Confirmada
-23,Cooling System,Radiator/Cooling Fan,AC not cooling at idle,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Motor/relay functioning properly,Sin Falla / Normal
-23,Cooling System,Radiator/Cooling Fan,Engine overheating + AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Faulty motor/relay,Falla Confirmada
-23,Cooling System,Radiator/Cooling Fan,Engine overheating + AC not cooling at idle,Test radiator fan operation,Fan not spinning,Inspect radiator fan motor and relay,Motor/relay functioning properly,Falla Confirmada
-23,Cooling System,Radiator/Cooling Fan,Engine overheating + AC not cooling at idle,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Faulty motor/relay,Falla Confirmada
-23,Cooling System,Radiator/Cooling Fan,Engine overheating + AC not cooling at idle,Test radiator fan operation,Fan operates correctly,Inspect radiator fan motor and relay,Motor/relay functioning properly,Sin Falla / Normal
-24,Cooling System,Radiator Hose,Coolant leak under vehicle,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,No leaks detected,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,No leaks detected,Sin Falla / Normal
-24,Cooling System,Radiator Hose,Visible wear/cracks on hoses,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Visible wear/cracks on hoses,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,No leaks detected,Falla Confirmada
-24,Cooling System,Radiator Hose,Visible wear/cracks on hoses,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Visible wear/cracks on hoses,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,No leaks detected,Sin Falla / Normal
-24,Cooling System,Radiator Hose,Coolant leak under vehicle + Visible wear/cracks on hoses,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle + Visible wear/cracks on hoses,Inspect radiator hoses for damage,Damaged hoses found,Check hose connections for leaks,No leaks detected,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle + Visible wear/cracks on hoses,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,Leaking connections,Falla Confirmada
-24,Cooling System,Radiator Hose,Coolant leak under vehicle + Visible wear/cracks on hoses,Inspect radiator hoses for damage,Hoses are in good condition,Check hose connections for leaks,No leaks detected,Sin Falla / Normal
-25,Cooling System,Water Pump,Engine overheating,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Pump working correctly,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Pump working correctly,Sin Falla / Normal
-25,Cooling System,Water Pump,Coolant leak near front of engine,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Coolant leak near front of engine,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Pump working correctly,Falla Confirmada
-25,Cooling System,Water Pump,Coolant leak near front of engine,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Coolant leak near front of engine,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Pump working correctly,Sin Falla / Normal
-25,Cooling System,Water Pump,Engine overheating + Coolant leak near front of engine,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating + Coolant leak near front of engine,Inspect water pump for leaks,Leaking pump,Test water pump for proper operation,Pump working correctly,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating + Coolant leak near front of engine,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Faulty pump,Falla Confirmada
-25,Cooling System,Water Pump,Engine overheating + Coolant leak near front of engine,Inspect water pump for leaks,No leaks detected,Test water pump for proper operation,Pump working correctly,Sin Falla / Normal
-26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Low/dirty gear oil,Falla Confirmada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Worn/damaged gears,Check gear oil level and condition,Sufficient/clean gear oil,Falla Confirmada
 26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Low/dirty gear oil,Falla Confirmada
 26,Drivetrain,Bevel Gears,Whining noise from drivetrain,Inspect bevel gears for wear or damage,Gears in good condition,Check gear oil level and condition,Sufficient/clean gear oil,Sin Falla / Normal

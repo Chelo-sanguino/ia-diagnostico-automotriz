@@ -17,22 +17,24 @@ uvicorn app.main:app --reload
 - Interfaz web: http://localhost:8000
 - Swagger UI: http://localhost:8000/docs  ·  Documento exportado: `docs/openapi.json`
 
-El primer arranque entrena el modelo inicial con `data/` (~10 s) y lo registra en la base de datos.
+En una **instalación limpia** (sin directorio `storage/` previo ni volumen Docker existente), el sistema inicia con la **base de datos vacía** (sin archivos locales ni modelo previo); en reinicios posteriores se conservan los datos ya persistidos.
+Para el primer entrenamiento, carga un archivo `.csv` desde la interfaz web (pestaña **Entrenamiento**) o mediante `POST /api/v1/training-files` y ejecuta `POST /api/v1/retrain`.
 Con Docker: `docker build -t ia-auto . && docker run -p 8000:8000 -v ia-data:/data ia-auto`.
 
 ## Endpoints (`/api/v1`)
 | Requisito | Método y ruta |
 |---|---|
 | Enviar datos y obtener predicción | `POST /predict` |
+| Registrar resultado real de predicción | `PATCH /predictions/{prediction_id}` |
 | Historial de predicciones | `GET /predictions` |
 | Métricas del modelo | `GET /metrics` |
-| Reentrenar | `POST /retrain` |
-| Enviar archivo de entrenamiento | `POST /training-files` (+ `GET /training-files`) |
+| Entrenar / Reentrenar desde la BD | `POST /retrain` |
+| Cargar CSV a BD y consultar cargas | `POST /training-files`, `GET /training-files`, `GET /training-stats` |
 | Extra: versiones / rollback / ejemplos | `GET /models`, `POST /models/{id}/activate`, `GET /examples` |
 
-Formato del archivo de entrenamiento: `.csv` con `category, symptoms, step_1, result_1, step_2, result_2`
-(opcional `subcategory`, `component_id`) o el `.json` con el formato original (`data/automotive_faults_aktc_obike_et_al.json`).
-Ejemplo rápido: `data/automotive_faults_tabular.csv`.
+Formato del archivo de entrenamiento: únicamente `.csv` con columnas `category, symptoms, step_1, result_1, step_2, result_2`
+(opcionales: `subcategory`, `component_id`). Todas las filas válidas y no duplicadas se almacenan directamente en la base de datos.
+Datasets de prueba incluidos: `data/prueba_1_inicial.csv` y `data/prueba_2_incremental.csv` (o `data/automotive_faults_tabular.csv`).
 
 ## Estructura
 ```

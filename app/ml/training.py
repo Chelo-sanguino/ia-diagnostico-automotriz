@@ -1,8 +1,4 @@
-"""Modelado y evaluación (fases 3 y 4 de CRISP-ML(Q)).
 
-Reproduce el pipeline del notebook: TF-IDF + Regresión Logística, partición
-agrupada por componente (sin fuga de información) y GridSearch con F1 macro.
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -58,9 +54,7 @@ def train_model(df_raw: pd.DataFrame) -> TrainResult:
 
     X, y, groups = df["text"], df["category"], df["component_id"]
 
-    # División agrupada: ningún componente aparece a la vez en train y test.
-    # El fold 0 es el hold-out "oficial" (igual que el notebook); los 4 folds
-    # (con GridSearch interno en cada uno = CV anidada) estiman la variabilidad real.
+    
     outer = StratifiedGroupKFold(n_splits=OUTER_SPLITS, shuffle=True, random_state=RANDOM_STATE)
     fold_scores = {"accuracy": [], "f1_macro": [], "balanced_accuracy": []}
     holdout = None
@@ -102,7 +96,7 @@ def train_model(df_raw: pd.DataFrame) -> TrainResult:
     labels = list(best.classes_)
     cm = confusion_matrix(y_te, y_pred, labels=labels)
 
-    # Modelo final: reentrenado con el 100 % de los datos limpios
+    # Modelo final
     best.fit(X, y)
 
     return TrainResult(

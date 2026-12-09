@@ -50,20 +50,50 @@ $('#predict-form').addEventListener('submit', async (e) => {
     const r = await api('/predict', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     $('#result').className = '';
     $('#result').innerHTML = `
-      <div class="conf">Sistema afectado más probable</div>
+      <div class="conf">Resultado de predicción (generado por la IA)</div>
       <div class="big-cat">${esc(r.predicted_category)}</div>
       <div class="conf">Confianza ${pct(r.confidence)} · modelo v${r.model_version} · registro #${r.id}</div>
       <div class="bar"><span style="width:${r.confidence * 100}%"></span></div>
       <h3>Top 3</h3>
       ${r.top_predictions.map(t => `<div class="top-row"><span>${esc(t.category)}</span>
-        <div class="bar blue"><span style="width:${t.probability * 100}%"></span></div><span class="p">${pct(t.probability, 0)}</span></div>`).join('')}`;
+        <div class="bar blue"><span style="width:${t.probability * 100}%"></span></div><span class="p">${pct(t.probability, 0)}</span></div>`).join('')}
+      <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+      <form id="actual-form" data-id="${r.id}">
+        <label>Resultado real (ingresado por el usuario)
+          <div class="inline" style="margin-top:6px">
+            <input name="actual_category" list="cat-suggestions" value="${esc(r.actual_category || '')}" placeholder="Ej.: ${esc(r.predicted_category)}" required>
+            <button class="btn primary" type="submit">Guardar</button>
+          </div>
+        </label>
+        <div id="actual-msg" class="msg"></div>
+      </form>`;
   } catch (err) { toast('Error: ' + err.message); }
+  finally { btn.disabled = false; }
+});
+
+$('#result').addEventListener('submit', async (e) => {
+  if (e.target.id !== 'actual-form') return;
+  e.preventDefault();
+  const id = e.target.dataset.id;
+  const actual_category = e.target.elements.actual_category.value.trim();
+  const msg = $('#actual-msg', e.target);
+  const btn = e.submitter; btn.disabled = true;
+  try {
+    const updated = await api(`/predictions/${id}`, {
+      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ actual_category }),
+    });
+    setMsg(msg, `✔ Resultado real guardado: ${updated.actual_category}`, 'ok');
+    toast(`Resultado real guardado en registro #${id}`);
+  } catch (err) { setMsg(msg, '✖ ' + err.message, 'err'); }
   finally { btn.disabled = false; }
 });
 
 $('#btn-example').addEventListener('click', async () => {
   try {
-    const [ex] = await api('/examples?n=1');
+    const list = await api('/examples?n=1');
+    if (!list.length) { toast('No hay registros en la base de datos. Carga un CSV primero.'); return; }
+    const ex = list[0];
     const f = $('#predict-form');
     for (const k of ['symptoms', 'step_1', 'result_1', 'step_2', 'result_2']) f.elements[k].value = ex[k];
     toast(`Ejemplo cargado (categoría real: ${ex.category})`);
@@ -82,14 +112,33 @@ async function loadHistory() {
     $('#hist-table tbody').innerHTML = d.items.length ? d.items.map(p => `<tr>
       <td>${p.id}</td><td>${fmtDate(p.created_at)}</td><td>${esc(p.symptoms)}</td>
       <td>${esc(p.step_1)}: <b>${esc(p.result_1)}</b><br>${esc(p.step_2)}: <b>${esc(p.result_2)}</b></td>
-      <td><span class="tag on">${esc(p.predicted_category)}</span></td><td class="num">${pct(p.confidence, 0)}</td><td>v${p.model_version_id}</td></tr>`).join('')
-      : '<tr><td colspan="7" class="empty">Aún no hay predicciones.</td></tr>';
+      <td><span class="tag on">${esc(p.predicted_category)}</span></td>
+      <td>${p.actual_category
+        ? `<span class="tag">${esc(p.actual_category)}</span> <button class="btn ghost" style="padding:2px 6px;font-size:11px" data-edit-actual="${p.id}" data-val="${esc(p.actual_category)}">✎</button>`
+        : `<button class="btn ghost" style="padding:3px 8px;font-size:12px" data-edit-actual="${p.id}" data-val="">Ingresar real</button>`}</td>
+      <td class="num">${pct(p.confidence, 0)}</td><td>v${p.model_version_id}</td></tr>`).join('')
+      : '<tr><td colspan="8" class="empty">Aún no hay predicciones.</td></tr>';
     const to = Math.min(hist.offset + hist.limit, hist.total);
     $('#hist-info').textContent = hist.total ? `${hist.offset + 1}–${to} de ${hist.total}` : '0 resultados';
     $('#hist-prev').disabled = hist.offset === 0;
     $('#hist-next').disabled = hist.offset + hist.limit >= hist.total;
   } catch (err) { toast('Error: ' + err.message); }
 }
+$('#hist-table').addEventListener('click', async (e) => {
+  const btn = e.target.closest('[data-edit-actual]');
+  if (!btn) return;
+  const id = btn.dataset.editActual;
+  const val = prompt(`Resultado real para predicción #${id}:`, btn.dataset.val || '');
+  if (val === null || !val.trim()) return;
+  try {
+    await api(`/predictions/${id}`, {
+      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ actual_category: val.trim() }),
+    });
+    toast(`Resultado real actualizado en #${id}`);
+    loadHistory();
+  } catch (err) { toast('Error: ' + err.message); }
+});
 $('#hist-refresh').addEventListener('click', () => { hist.offset = 0; loadHistory(); });
 $('#hist-filter').addEventListener('change', () => { hist.offset = 0; loadHistory(); });
 $('#hist-prev').addEventListener('click', () => { hist.offset = Math.max(0, hist.offset - hist.limit); loadHistory(); });
@@ -102,6 +151,8 @@ async function loadMetrics() {
     const m = await api('/metrics');
     const sel = $('#hist-filter');
     if (sel.options.length === 1) m.classes.forEach(c => sel.add(new Option(c, c)));
+    const dl = $('#cat-suggestions');
+    if (dl && !dl.children.length) m.classes.forEach(c => { const o = document.createElement('option'); o.value = c; dl.appendChild(o); });
     const cv = m.nested_cv;
     const rows = m.classes.map(c => ({ c, ...m.per_class[c] }));
     box.innerHTML = `
@@ -150,12 +201,34 @@ function renderConfusion({ labels, matrix }) {
 }
 
 // ---------------------------------------------------------- entrenamiento --
+async function loadTrainingStats() {
+  try {
+    const s = await api('/training-stats');
+    const box = $('#db-stats');
+    if (box) {
+      const confTxt = s.confirmed_predictions ? ` + ${s.confirmed_predictions} predicciones confirmadas` : '';
+      box.innerHTML = s.total_records
+        ? `<b>Base de datos:</b> ${s.total_records} registros de CSV${confTxt} · ${s.categories_count} categorías.`
+        : `<b>Base de datos vacía:</b> 0 registros. Carga un archivo CSV para el primer entrenamiento.`;
+    }
+    const btn = $('#btn-retrain');
+    if (btn) btn.textContent = s.has_active_model ? 'Reentrenar modelo' : 'Entrenar modelo';
+    const dl = $('#cat-suggestions');
+    if (dl && s.categories.length) {
+      dl.innerHTML = s.categories.map(c => `<option value="${esc(c)}"></option>`).join('');
+    }
+  } catch { /* sin stats */ }
+}
+
 async function loadFiles() {
+  loadTrainingStats();
   try {
     const files = await api('/training-files');
     $('#files-table tbody').innerHTML = files.length ? files.map(f => `<tr><td>${f.id}</td><td>${esc(f.original_name)}</td>
-      <td>${esc(f.file_format)}</td><td class="num">${f.rows_count}</td><td class="num">${f.categories_count}</td><td>${fmtDate(f.uploaded_at)}</td></tr>`).join('')
-      : '<tr><td colspan="6" class="empty">Sin archivos subidos todavía.</td></tr>';
+      <td class="num">${f.total_rows || f.rows_count}</td><td class="num">${f.rows_count}</td>
+      <td class="num">${f.duplicate_rows || 0}</td><td class="num">${f.invalid_rows || 0}</td>
+      <td class="num">${f.categories_count}</td><td>${fmtDate(f.uploaded_at)}</td></tr>`).join('')
+      : '<tr><td colspan="8" class="empty">Sin cargas CSV todavía.</td></tr>';
   } catch (err) { toast('Error: ' + err.message); }
 }
 
@@ -163,12 +236,24 @@ $('#upload-form').addEventListener('submit', async (e) => {
   e.preventDefault();
   const file = $('#file-input').files[0];
   const msg = $('#upload-msg');
+  const sum = $('#upload-summary');
   if (!file) return;
   const fd = new FormData(); fd.append('file', file);
-  e.submitter.disabled = true; setMsg(msg, 'Validando…');
+  e.submitter.disabled = true; setMsg(msg, 'Validando fila por fila y cargando a la base de datos…');
+  if (sum) sum.innerHTML = '';
   try {
     const r = await api('/training-files', { method: 'POST', body: fd });
-    setMsg(msg, `✔ "${r.original_name}" válido: ${r.rows_count} filas, ${r.categories_count} categorías.`, 'ok');
+    setMsg(msg, '✔ ' + r.message, 'ok');
+    if (sum) {
+      sum.innerHTML = `
+        <div class="kpis" style="margin-top:12px;margin-bottom:6px">
+          <div class="kpi"><div class="l">Enviadas</div><div class="v">${r.total_rows}</div></div>
+          <div class="kpi"><div class="l">Cargadas (nuevas)</div><div class="v" style="color:var(--ok)">${r.inserted_rows}</div></div>
+          <div class="kpi"><div class="l">Duplicadas</div><div class="v">${r.duplicate_rows}</div></div>
+          <div class="kpi"><div class="l">Inválidas</div><div class="v" style="color:var(--bad)">${r.invalid_rows}</div></div>
+        </div>
+        <div class="hint">Base de datos: <b>${r.total_in_db}</b> filas (${r.previous_in_db} iniciales + ${r.inserted_rows} nuevas).</div>`;
+    }
     e.target.reset(); loadFiles();
   } catch (err) { setMsg(msg, '✖ ' + err.message, 'err'); }
   finally { e.submitter.disabled = false; }
@@ -179,7 +264,7 @@ $('#btn-retrain').addEventListener('click', async (e) => {
   btn.disabled = true; out.innerHTML = ''; setMsg(msg, 'Entrenando… (búsqueda de hiperparámetros + CV agrupada)');
   try {
     const r = await api('/retrain', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ include_uploaded: $('#opt-uploaded').checked, activate: $('#opt-activate').checked }) });
+      body: JSON.stringify({ include_uploaded: true, activate: $('#opt-activate').checked }) });
     setMsg(msg, '✔ ' + r.message, 'ok');
     const n = r.new_model, p = r.previous_active_model;
     const d = (a, b) => { const x = a - b; return `<span class="delta ${x >= 0 ? 'up' : 'down'}">${x >= 0 ? '▲' : '▼'} ${Math.abs(x).toFixed(3)}</span>`; };
@@ -189,6 +274,8 @@ $('#btn-retrain').addEventListener('click', async (e) => {
       <tr><td>Muestras</td><td class="num">${p ? p.training_samples : '—'}</td><td class="num">${n.training_samples}</td><td></td></tr></tbody></table></div>
       <p class="hint">Los hold-outs pueden contener componentes distintos; compara también la CV anidada en la pestaña Métricas.</p>`;
     refreshPill();
+    loadTrainingStats();
+    loadMetrics();
   } catch (err) { setMsg(msg, '✖ ' + err.message, 'err'); }
   finally { btn.disabled = false; }
 });
