@@ -17,7 +17,7 @@ uvicorn app.main:app --reload
 - Interfaz web: http://localhost:8000
 - Swagger UI: http://localhost:8000/docs  ·  Documento exportado: `docs/openapi.json`
 
-El sistema inicia con la **base de datos vacía** (sin archivos locales ni modelo previo).
+En una **instalación limpia** (sin directorio `storage/` previo ni volumen Docker existente), el sistema inicia con la **base de datos vacía** (sin archivos locales ni modelo previo); en reinicios posteriores se conservan los datos ya persistidos.
 Para el primer entrenamiento, carga un archivo `.csv` desde la interfaz web (pestaña **Entrenamiento**) o mediante `POST /api/v1/training-files` y ejecuta `POST /api/v1/retrain`.
 Con Docker: `docker build -t ia-auto . && docker run -p 8000:8000 -v ia-data:/data ia-auto`.
 

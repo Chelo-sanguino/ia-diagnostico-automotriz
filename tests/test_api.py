@@ -130,6 +130,10 @@ def test_predict_actual_result_and_history(client):
     assert body["actual_category"] is None
     assert 0 <= body["confidence"] <= 1 and len(body["top_predictions"]) == 3
 
+    # Rechazar resultado real vacío o solo espacios
+    bad_upd = client.patch(f"/api/v1/predictions/{body['id']}", json={"actual_category": "   "})
+    assert bad_upd.status_code == 422
+
     # Registrar resultado real ingresado por el usuario
     upd = client.patch(f"/api/v1/predictions/{body['id']}", json={"actual_category": "ABS System"})
     assert upd.status_code == 200

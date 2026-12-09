@@ -102,10 +102,13 @@ def predict_and_log(db: Session, payload: dict) -> Prediction:
 
 
 def update_prediction_actual(db: Session, prediction_id: int, actual_category: str) -> Prediction:
+    cleaned = actual_category.strip()
+    if not cleaned:
+        raise ValueError("El resultado real no puede estar vacío.")
     row = db.get(Prediction, prediction_id)
     if row is None:
         raise LookupError(f"No existe la predicción {prediction_id}")
-    row.actual_category = actual_category.strip()
+    row.actual_category = cleaned
     db.commit()
     db.refresh(row)
     return row

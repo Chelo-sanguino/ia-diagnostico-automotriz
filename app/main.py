@@ -1,15 +1,18 @@
 """Punto de entrada FastAPI: API REST + interfaz web estática."""
 from contextlib import asynccontextmanager
 
+from pathlib import Path
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from sqlalchemy import inspect, text
+from sqlalchemy import inspect, select, text
 
 from app import models  # noqa: F401  (registra las tablas)
 from app.config import FRONTEND_DIR
-from app.database import Base, engine
+from app.database import Base, SessionLocal, engine
+from app.ml.data import DatasetError, parse_csv_rows
 from app.routers import api
 
 DESCRIPTION = """
@@ -42,6 +45,46 @@ def _migrate_existing_tables() -> None:
             for col_name, col_def in cols.items():
                 if col_name not in existing:
                     conn.execute(text(f"ALTER TABLE {table} ADD COLUMN {col_name} {col_def}"))
+
+    # Backfill idempotente de archivos CSV previos (si existían en BD antes de usar training_records)
+    with SessionLocal() as db:
+        legacy_files = list(
+            db.scalars(
+                select(models.TrainingFile)
+                .where(models.TrainingFile.stored_path != "")
+                .order_by(models.TrainingFile.id)
+            )
+        )
+        if not legacy_files:
+            return
+        seen_hashes = set(db.scalars(select(models.TrainingRecord.row_hash)))
+        for lf in legacy_files:
+            p = Path(lf.stored_path)
+            if lf.file_format != "csv" or not p.exists():
+                continue
+            try:
+                valid_rows, _, _ = parse_csv_rows(p.read_bytes())
+            except DatasetError:
+                continue
+            comp_map: dict[str, int] = {}
+            offset = lf.id * 10_000
+            new_recs: list[models.TrainingRecord] = []
+            for r in valid_rows:
+                if r["row_hash"] in seen_hashes:
+                    continue
+                seen_hashes.add(r["row_hash"])
+                comp_key = r["raw_component_id"] or f"{r['category']}|{r['subcategory'] or r['step_1']}"
+                if comp_key not in comp_map:
+                    comp_map[comp_key] = offset + len(comp_map) + 1
+                new_recs.append(models.TrainingRecord(
+                    upload_id=lf.id, component_id=comp_map[comp_key], category=r["category"],
+                    subcategory=r["subcategory"], symptoms=r["symptoms"], step_1=r["step_1"],
+                    result_1=r["result_1"], step_2=r["step_2"], result_2=r["result_2"],
+                    row_hash=r["row_hash"],
+                ))
+            if new_recs:
+                db.add_all(new_recs)
+        db.commit()
 
 
 @asynccontextmanager

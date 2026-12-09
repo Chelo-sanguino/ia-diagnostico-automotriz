@@ -46,6 +46,8 @@ def predict(body: schemas.PredictRequest, db: Session = Depends(get_db)):
 def update_prediction_actual(prediction_id: int, body: schemas.PredictionActualUpdate, db: Session = Depends(get_db)):
     try:
         return services.update_prediction_actual(db, prediction_id, body.actual_category)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc))
     except LookupError as exc:
         raise HTTPException(404, str(exc))
 

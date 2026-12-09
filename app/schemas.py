@@ -2,7 +2,7 @@
 from datetime import datetime
 from typing import Any, Optional
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
 class PredictRequest(BaseModel):
@@ -37,6 +37,14 @@ class PredictResponse(BaseModel):
 
 class PredictionActualUpdate(BaseModel):
     actual_category: str = Field(..., min_length=1, max_length=100, description="Resultado real ingresado por el usuario.")
+
+    @field_validator("actual_category")
+    @classmethod
+    def _must_not_be_blank(cls, v: str) -> str:
+        cleaned = v.strip()
+        if not cleaned:
+            raise ValueError("El resultado real no puede estar vacío.")
+        return cleaned
 
 
 class PredictionOut(BaseModel):
